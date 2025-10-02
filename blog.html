@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en" class="">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LightHouse | BlogPage</title>
+    <link rel="icon" href="assets/image/logo.png">
+
+    <!-- Alexandra font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Alexandria:wght@100..900&family=Libertinus+Sans:ital,wght@0,400;0,700;1,400&family=Noto+Naskh+Arabic:wght@400..700&family=Readex+Pro:wght@160..700&display=swap"
+        rel="stylesheet">
+
+    <!-- font awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <!-- animation scroll -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <!-- swiper  -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <!-- style css -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body class="dark:bg-dark-background ">
+
+
+    <!-- start nav  -->
+
+    <nav
+        class="z-1000 sticky top-0 bg-primary-blue dark:inset-shadow-none inset-shadow-xs inset-shadow-black   dark:bg-gradient-to-t from-dark-primary-blue to-dark-secondary-blue">
+        <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4 ">
+
+            <!-- left -->
+            <a href="index.html" class="flex items-center space-x-3 rtl:space-x-reverse">
+                <img src="assets/image/logo.png" class="h-[75px] w-[75px] mb-2 " alt=" Logo" />
+                <span
+                    class="self-center text-2xl font-semibold whitespace-nowrap text-text-logo dark:text-accent-gold first-letter:text-3xl">Light<span
+                        class="text-3xl">H</span>ouse</span>
+            </a>
+
+            <!-- right -->
+            <div class="flex items-center md:order-2 space-x-3 md:space-x-0 rtl:space-x-reverse">
+                <button type="button" class="flex text-sm bg-gray-800 rounded-full md:me-0 " id="user-menu-button"
+                    aria-expanded="false" data-dropdown-toggle="user-dropdown" data-dropdown-placement="bottom">
+                    <span class="sr-only">Open user menu</span>
+                    <img class="w-10 h-10 rounded-full" src="assets/image/98871e91476a2a59e755bc4727ec5e63.png"
+                        alt="user photo">
+                </button>
+                <!-- Dropdown menu -->
+                <div class="z-50 hidden my-4 text-base list-none bg-white divide-y divide-gray-100 rounded-lg shadow-sm dark:bg-gray-700 dark:divide-gray-600"
+                    id="user-dropdown">
+                    <div class="px-4 py-3">
+                        <span class="block text-sm text-gray-900 dark:text-white">Bonnie Green</span>
+                        <span class="block text-sm  text-gray-500 truncate dark:text-gray-400">bonnie@gmail.com</span>
+                    </div>
+                    <ul class="py-2" aria-labelledby="user-menu-button">
+                        <li>
+                            <a href="#"
+                                class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 dark:hover:bg-gray-600 dark:text-gray-200 dark:hover:text-white">Dashboard</a>
+                        </li>
+                        <li>
+                            <a href="#"
+                                class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 dark:hover:bg-gray-600 dark:text-gray-200 dark:hover:text-white">Settings</a>
+                        </li>
+
+                        <li>
+                            <a href="#"
+                                class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 dark:hover:bg-gray-600 dark:text-gray-200 dark:hover:text-white">Sign
+                                out</a>
+                        </li>
+                    </ul>
+                </div>
+
+
+                <button data-collapse-toggle="navbar-user" type="button"
+                    class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-gray-500 rounded-lg md:hidden hover:bg-gray-100   dark:text-gray-400 dark:hover:bg-gray-700 dark:focus:ring-gray-600"
+                    aria-controls="navbar-user" aria-expanded="false">
+                    <span class="sr-only">Open main menu</span>
+                    <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none"
+                        viewBox="0 0 17 14">
+                        <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M1 1h15M1 7h15M1 13h15" />
+                    </svg>
+                </button>
+            </div>
+
+            <!-- center -->
+
+            <div class="items-center justify-between hidden w-full   md:flex md:w-auto md:order-1" id="navbar-user">
+                <ul
+                    class="flex md:items-center flex-col font-medium p-4   md:p-0 mt-4 border border-gray-100 rounded-lg md:space-x-8 rtl:space-x-reverse md:flex-row md:mt-0 md:border-0    dark:border-gray-700">
+                    <li>
+                        <a href="index.html"
+                            class="block py-2 px-3 text-accent-gold bg-transparent rounded-sm md:bg-transparent  md:p-0 md:dark:text-dark-text border-b-2 dark:border-dark-text"
+                            aria-current="page">Home</a>
+                    </li>
+                    <li>
+                        <a href="#"
+                            class="block py-2 px-3  hover:bg-gray-100 text-gray-900 md:hover:bg-transparent md:hover:text-accent-gold md:p-0 dark:text-white md:dark:hover:text- dark:hover:bg-gray-700 dark:hover:text-dark-text md:dark:hover:bg-transparent dark:border-gray-700">About
+                            Us</a>
+                    </li>
+                    <li>
+                        <a href="#"
+                            class="block py-2 px-3  hover:bg-gray-100 text-gray-900 md:hover:bg-transparent md:hover:text-accent-gold md:p-0 dark:text-white md:dark:hover:text- dark:hover:bg-gray-700 dark:hover:text-dark-text md:dark:hover:bg-transparent dark:border-gray-700">
+                            Projects</a>
+                    </li>
+                    <li>
+                        <a href="#"
+                            class="block py-2 px-3  hover:bg-gray-100 text-gray-900 md:hover:bg-transparent md:hover:text-accent-gold md:p-0 dark:text-white md:dark:hover:text- dark:hover:bg-gray-700 dark:hover:text-dark-text md:dark:hover:bg-transparent dark:border-gray-700">
+                            Pricing</a>
+                    </li>
+                    <li>
+                        <a href="#"
+                            class="block py-2 px-3  hover:bg-gray-100 text-gray-900 md:hover:bg-transparent md:hover:text-accent-gold md:p-0 dark:text-white md:dark:hover:text- dark:hover:bg-gray-700 dark:hover:text-dark-text md:dark:hover:bg-transparent dark:border-gray-700">
+                            Mentors</a>
+                    </li>
+                    <li>
+                        <a href="#"
+                            class="block py-2 px-3  hover:bg-gray-100 text-gray-900 md:hover:bg-transparent md:hover:text-accent-gold md:p-0 dark:text-white md:dark:hover:text- dark:hover:bg-gray-700 dark:hover:text-dark-text md:dark:hover:bg-transparent dark:border-gray-700">
+                            Courses</a>
+                    </li>
+
+                    <li>
+                        <button id="theme-toggle" type="button"
+                            class="text-gray-500 dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-700  rounded-2xl  text-sm py-1 px-3 block">
+                            <svg id="theme-toggle-dark-icon" class="hidden w-5 h-5" fill="currentColor"
+                                viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path>
+                            </svg>
+                            <svg id="theme-toggle-light-icon" class="hidden w-5 h-5" fill="currentColor"
+                                viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z"
+                                    fill-rule="evenodd" clip-rule="evenodd"></path>
+                            </svg>
+                        </button>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- end nav -->
+
+
+    <section
+        class="relative w-full h-[550px] bg-cover  shadow-xl shadow-gray-500 dark:shadow-dark-border  overflow-hidden "
+        style="background-image: url(assets/image/BLOG-2.png); background-position: center; background-repeat: no-repeat;  background-size: cover;">
+        <div class="w-full h-full bg-[#0000004f] absolute top-0 left-0 z-9 "></div>
+    </section>
+
+    <section>
+        <div
+            class="container mx-auto md:w-[70%] bg-gray-100 dark:bg-gray-900 dark:border-2 dark:border-gray-700 dark:md:shadow-3xl-me    mt-14 p-4 md:p-12 rounded-2xl">
+            <h2 class="text-dark-background dark:text-accent-gold  text-4xl">The Power of Creativity: How a Small
+                Project Can Change Your Life</h2>
+            <h5 class="text-2xl text-gray-500 dark:text-primary-blue mx-5 mt-5">lele palmer</h5>
+            <div class="post-content p-8 leading-10">
+                <p class="dark:text-dark-text">We often associate "creativity" with grand artists, groundbreaking
+                    scientists, or visionary entrepreneurs. We think of masterpieces, revolutionary inventions, or
+                    global movements. But what if I told you that the true power of creativity lies not just in these
+                    monumental achievements, but in the smallest, most unassuming projects?</p>
+                <br>
+                <p class="dark:text-dark-text">It's easy to feel intimidated by the idea of being "creative." Maybe you
+                    believe you're not artistic, or that your ideas aren't original enough. But creativity isn't about
+                    being a genius; it's about <strong>making something new, no matter how small, and engaging with the
+                        process.</strong></p>
+                <br>
+
+                <h2 class="section-title text-dark-background dark:text-primary-blue text-2xl mb-4"
+                    style="font-weight: 800;">The Ripple Effect of a Small Spark</h2>
+
+                <p class="dark:text-dark-text">Imagine starting a tiny project – something that might seem
+                    insignificant. Perhaps it’s a daily five-minute sketch, a short poem written during your commute, a
+                    new recipe you've always wanted to try, or even just reorganizing a cluttered drawer. At first
+                    glance, these seem like trivial activities. But their impact can be profound.</p>
+
+                <p class="mt-3 dark:text-dark-text">Here’s how a small creative project can become a catalyst for major
+                    life changes:</p>
+
+                <ul class="list-decimal ml-5 dark:text-dark-text">
+                    <li><strong>It Builds Momentum:</strong> Big changes rarely happen overnight. They are the sum of
+                        many small steps. A small creative project is a perfect first step. Completing it gives you a
+                        sense of accomplishment, building momentum and confidence to tackle slightly larger challenges.
+                    </li>
+                    <li><strong>It Unlocks Hidden Skills and Passions:</strong> You might discover a hidden talent you
+                        never knew you had. That five-minute sketch could reveal an innate artistic flair. That simple
+                        recipe could ignite a passion for culinary arts.</li>
+                    <li><strong>It Provides a Mental Escape:</strong> In our fast-paced world, stress and burnout are
+                        common. Engaging in a creative activity, even for a short period, can be incredibly therapeutic.
+                        It shifts your focus from anxieties to an enjoyable task.</li>
+                    <li><strong>It Fosters Problem-Solving Skills:</strong> Every creative project, no matter how small,
+                        involves problem-solving. How do I make this color pop? What's the best way to arrange these
+                        elements? These micro-challenges sharpen your critical thinking and adaptability.</li>
+                    <li><strong>It Connects You with Others:</strong> Sharing your small creations, whether it’s a
+                        handmade gift, a blog post, or a new dish, can open doors to new connections. It sparks
+                        conversations, builds community, and can lead to unexpected friendships.</li>
+                    <li><strong>It Cultivates a Growth Mindset:</strong> When you consistently engage in creative
+                        activities, you train your brain to embrace challenges and view mistakes as learning
+                        opportunities.</li>
+                </ul>
+                <br>
+                <h2 class="section-title dark:text-primary-blue text-dark-background text-2xl mb-4 "
+                    style="font-weight: 800;">How to Get Started</h2>
+                <p class="dark:text-dark-text">Don't wait for inspiration to strike like lightning. Start small.</p>
+
+                <ul class="list-decimal ml-5 dark:text-dark-text">
+                    <li><strong>Dedicate 15 minutes a day:</strong> It could be drawing, writing, playing an instrument,
+                        or coding.</li>
+                    <li><strong>Pick one simple goal:</strong> "Write one paragraph today." "Learn one new chord." "Take
+                        one interesting photo."</li>
+                    <li><strong>Don't strive for perfection:</strong> The goal is the process, not the flawless end
+                        product.</li>
+                </ul>
+
+                <p class="dark:text-dark-text">Your life-changing journey might not begin with a grand vision, but with
+                    a humble, creative spark. Give yourself permission to explore, create, and watch as those small
+                    ripples turn into powerful waves of change.</p>
+
+                <p class="call-to-action text-primary-blue">What small creative project will you start today?</p>
+              <div class="flex flex-col-reverse md:flex-row md:justify-between items-center">
+                  <ul class="share flex gap-4 mt-10">
+                      <li class="text-2xl dark:text-dark-text text-dark-background  hover:text-accent-gold cursor-pointer"><i
+                              class="fa-brands fa-facebook"></i></li>
+                      <li class="text-2xl dark:text-dark-text text-dark-background hover:text-accent-gold cursor-pointer "><i
+                              class="fa-brands fa-whatsapp"></i></li>
+                      <li class="text-2xl dark:text-dark-text text-dark-background  hover:text-accent-gold  cursor-pointer"><i
+                              class="fa-brands fa-instagram"></i>
+                      </ul>
+                      <p class="text-xl dark:text-dark-text text-dark-background mt-10" >19/6/2025 11:20AM</p>
+              </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+    <section class="py-8 bg-gray-50 dark:bg-dark-background mt-16 relative">
+        <div class="mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-extrabold text-dark-background dark:text-accent-gold mb-8">Related blogs</h2>
+
+            <div class="swiper mySwiper relative ">
+                <div class="swiper-wrapper ">
+                    <div class="swiper-slide ">
+                        <div class="bg-white rounded-lg shadow-md overflow-hidden h-[450px] dark:bg-dark-card">
+                            <img src="assets/image/blogs/1.png" alt="Advanced Color Theory"
+                                class="w-full h-48 object-cover">
+                            <div class="p-4 flex flex-col">
+                                <h3 class="mt-2 text-md font-semibold text-dark-background">Mastering the Art of Remote
+                                    Work: Tips for Productivity</h3>
+                                <p class="mt-1 text-sm dark:text-dark-text">lele palmer</p>
+                                <div class="mt-3 flex items-center text-sm text-gray-400 ">
+                                    A guide on how to stay focused and productive when working from home, covering
+                                    aspects like time management 
+
+                                </div>
+                                 <button
+                                    class="bg-primary-blue w-full text-center self-end mt-6 hover:bg-accent-gold p-2 rounded-2xl  transition-[1s] cursor-pointer">Read
+                                    now</button>
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide ">
+                        <div class="bg-white rounded-lg shadow-md overflow-hidden  h-[450px] dark:bg-dark-card">
+                            <img src="assets/image/blogs/2.png" alt="Advanced Color Theory"
+                                class="w-full h-48 object-cover">
+                            <div class="p-4 flex flex-col">
+                                <h3 class="mt-2 text-md font-semibold text-dark-background">Unlocking Your Inner Artist:
+                                    Simple Drawing Exercises </h3>
+                                <p class="mt-1 text-sm dark:text-dark-text">Bonnie Green</p>
+                                <div class="mt-3 flex items-center text-sm text-gray-400 ">
+                                    An encouraging article for those new to art, providing easy-to-follow exercises to
+                                    kickstart their creative journey.
+                                </div>
+                                 <button
+                                    class="bg-primary-blue w-full text-center self-end mt-6 hover:bg-accent-gold p-2 rounded-2xl  transition-[1s] cursor-pointer">Read
+                                    now</button>
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide ">
+                        <div class="bg-white rounded-lg shadow-md overflow-hidden  h-[450px] dark:bg-dark-card">
+                            <img src="assets/image/blogs/3.jpg" alt="Advanced Color Theory"
+                                class="w-full h-48 object-cover">
+                            <div class="p-4 flex flex-col">
+
+                                <h3 class="mt-2 text-md font-semibold text-dark-background">The Beginner's Guide to
+                                    Photography: Capturing Stunning </h3>
+                                <p class="mt-1 text-sm dark:text-dark-text"> Omar Zaki
+
+                                </p>
+                                <div class="mt-3 flex items-center text-sm text-gray-400 ">
+                                    An article that breaks down the basics of photography, from understanding your
+                                    camera to mastering composition .
+                                </div>
+                                 <button
+                                    class="bg-primary-blue w-full text-center self-end mt-6 hover:bg-accent-gold p-2 rounded-2xl  transition-[1s] cursor-pointer">Read
+                                    now</button>
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide ">
+                        <div class="bg-white rounded-lg shadow-md overflow-hidden  h-[450px] dark:bg-dark-card">
+                            <img src="assets/image/blogs/4.jpg" alt="Advanced Color Theory"
+                                class="w-full h-48 object-cover">
+                            <div class="p-4 felx flex-col">
+
+                                <h3 class="mt-2 text-md font-semibold text-dark-background">5 Healthy Recipes You Can
+                                    Cook in Under 30 Minutes
+                                </h3>
+                                <p class="mt-1 text-sm dark:text-dark-text"> Ben Carter</p>
+                                <div class="mt-3 flex items-center text-sm text-gray-400 ">
+                                    A practical article with quick and easy recipes for busy people who want to eat
+                                    healthier.
+                                </div>
+                                 <button
+                                    class="bg-primary-blue w-full text-center self-end mt-6 hover:bg-accent-gold p-2 rounded-2xl  transition-[1s] cursor-pointer">Read
+                                    now</button>
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide ">
+                        <div class="bg-white rounded-lg shadow-md overflow-hidden  h-[450px] dark:bg-dark-card">
+                            <img src="assets/image/blogs/5.jpg" alt="Advanced Color Theory"
+                                class="w-full h-48 object-cover">
+                            <div class="p-4 flex flex-col ">
+
+                                <h3 class="mt-2 text-md font-semibold text-dark-background">Mindful Living: Simple Steps
+                                    to Reduce Stress and Find Inner
+                                </h3>
+                                <p class="mt-1 text-sm dark:text-dark-text"> Maya Khan </p>
+                                <div class="mt-3 flex items-center text-sm text-gray-400 ">
+                                    An article focusing on mental well-being and simple habits you can adopt to live a more centered life.
+                                </div>
+                                <button
+                                    class="bg-primary-blue w-full text-center self-end mt-6 hover:bg-accent-gold p-2 rounded-2xl  transition-[1s] cursor-pointer">Read
+                                    now</button>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+
+                </div>
+            </div>
+            <div class="swiper-button-prev text-indigo-600 left-4 md:left-8"></div>
+            <div class="swiper-button-next text-indigo-600 right-4 md:right-8"></div>
+    </section>
+
+
+    <!-- < !--start footer-- > -->
+
+    <footer
+        class="pt-16 bg-primary-blue dark:inset-shadow-none inset-shadow-xs inset-shadow-black mt-[100px]   dark:bg-gradient-to-b from-dark-primary-blue to-dark-secondary-blue">
+        <div class="container mx-auto pb-6">
+            <div>
+                <h2
+                    class="self-center text-center text-4xl font-semibold whitespace-nowrap text-text-logo dark:text-accent-gold first-letter:text-5xl">
+                    Light<span class="text-5xl">H</span>ouse</h2>
+            </div>
+            <div class="items-center mt-8 justify-between  w-full    flex md:w-auto md:order-1">
+                <ul
+                    class="flex items-center  font-medium px-4 md:p-8 mx-auto    mt-4   md:space-x-8 rtl:space-x-reverse md:flex-row md:mt-0     ">
+                    <li>
+                        <a href="index.html"
+                            class="block py-2 px-2 md:px-3  text-xs md:text-xl text-accent-gold bg-transparent rounded-sm md:bg-transparent md:text-accent-gold md:p-0 md:dark:text-dark-text border-b-2 dark:border-dark-text"
+                            aria-current="page">Home</a>
+                    </li>
+                    <li>
+                        <a href="#"
+                            class="block py- px-22md: px-3 text-xs md:text-xl  hover:bg-gray-100 text-gray-900 md:hover:bg-transparent md:hover:text-accent-gold md:p-0 dark:text-white md:dark:hover:text- dark:hover:bg-gray-700 dark:hover:text-dark-text md:dark:hover:bg-transparent dark:border-gray-700">About
+                            Us</a>
+                    </li>
+                    <li>
+                        <a href="#"
+                            class="block py-2 px-2 md:px-3  text-xs md:text-xl hover:bg-gray-100 text-gray-900 md:hover:bg-transparent md:hover:text-accent-gold md:p-0 dark:text-white md:dark:hover:text- dark:hover:bg-gray-700 dark:hover:text-dark-text md:dark:hover:bg-transparent dark:border-gray-700">
+                            Projects</a>
+                    </li>
+                    <li>
+                        <a href="#"
+                            class="block py-2 px-2 md:px-3  text-xs md:text-xl hover:bg-gray-100 text-gray-900 md:hover:bg-transparent md:hover:text-accent-gold md:p-0 dark:text-white md:dark:hover:text- dark:hover:bg-gray-700 dark:hover:text-dark-text md:dark:hover:bg-transparent dark:border-gray-700">
+                            Pricing</a>
+                    </li>
+                    <li>
+                        <a href="#"
+                            class="block py-2 px-2 md:px-3  text-xs md:text-xl hover:bg-gray-100 text-gray-900 md:hover:bg-transparent md:hover:text-accent-gold md:p-0 dark:text-white md:dark:hover:text- dark:hover:bg-gray-700 dark:hover:text-dark-text md:dark:hover:bg-transparent dark:border-gray-700">
+                            Mentors</a>
+                    </li>
+                    <li>
+                        <a href="#"
+                            class="block py-2 px-2 md:px-3  text-xs md:text-xl hover:bg-gray-100 text-gray-900 md:hover:bg-transparent md:hover:text-accent-gold md:p-0 dark:text-white md:dark:hover:text- dark:hover:bg-gray-700 dark:hover:text-dark-text md:dark:hover:bg-transparent dark:border-gray-700">
+                            Courses</a>
+                    </li>
+
+
+
+                </ul>
+            </div>
+            <div class="items-center md:mt-8 mt-2 justify-between  w-full  flex md:w-auto md:order-1">
+                <ul
+                    class="flex md:items-center  font-medium p-4 mx-auto   md:p-0 mt-4   md:space-x-8 rtl:space-x-reverse  md:mt-0  gap-4   ">
+
+                    <li class="text-2xl text-dark-text dark:text-dark-background  hover:text-accent-gold "><i
+                            class="fa-brands fa-facebook"></i></li>
+                    <li class="text-2xl text-dark-text  dark:text-dark-background hover:text-accent-gold "><i
+                            class="fa-brands fa-whatsapp"></i></li>
+                    <li class="text-2xl text-dark-text dark:text-dark-background  hover:text-accent-gold "><i
+                            class="fa-brands fa-instagram"></i></li>
+                </ul>
+            </div>
+        </div>
+        <div class="bg-dark-primary-blue py-3 ">
+            <h2 class="text-dark-text text-center">&copy; All Rights Reserved</h2>
+        </div>
+    </footer>
+
+
+    <!-- end footer-- > -->
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/scrollreveal@4.0.0/dist/scrollreveal.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
+    <script src="assets/javascript/script.js"></script>
+</body>
+
+</html>

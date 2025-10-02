@@ -1,0 +1,1255 @@
+<!DOCTYPE html>
+<html lang="en" class="">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LightHouse | Interior Design 1</title>
+  <link rel="icon" href="assets/image/logo.png">
+
+  <!-- Alexandra font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Alexandria:wght@100..900&family=Libertinus+Sans:ital,wght@0,400;0,700;1,400&family=Noto+Naskh+Arabic:wght@400..700&family=Readex+Pro:wght@160..700&display=swap"
+    rel="stylesheet">
+
+  <!-- font awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+  <!-- animation scroll -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+  <!-- swiper  -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <!-- style css -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body class="dark:bg-dark-background ">
+
+
+  <!-- start nav  -->
+
+  <nav
+    class="z-1000 sticky top-0 bg-primary-blue dark:inset-shadow-none inset-shadow-xs inset-shadow-black   dark:bg-gradient-to-t from-dark-primary-blue to-dark-secondary-blue">
+    <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4 ">
+
+      <!-- left -->
+      <a href="index.html" class="flex items-center space-x-3 rtl:space-x-reverse">
+        <img src="assets/image/logo.png" class="h-[75px] w-[75px] mb-2 " alt=" Logo" />
+        <span
+          class="self-center text-2xl font-semibold whitespace-nowrap text-text-logo dark:text-accent-gold first-letter:text-3xl">Light<span
+            class="text-3xl">H</span>ouse</span>
+      </a>
+
+      <!-- right -->
+      <div class="flex items-center md:order-2 space-x-3 md:space-x-0 rtl:space-x-reverse">
+        <button type="button" class="flex text-sm bg-gray-800 rounded-full md:me-0 " id="user-menu-button"
+          aria-expanded="false" data-dropdown-toggle="user-dropdown" data-dropdown-placement="bottom">
+          <span class="sr-only">Open user menu</span>
+          <img class="w-10 h-10 rounded-full" src="assets/image/98871e91476a2a59e755bc4727ec5e63.png" alt="user photo">
+        </button>
+        <!-- Dropdown menu -->
+        <div
+          class="z-50 hidden my-4 text-base list-none bg-white divide-y divide-gray-100 rounded-lg shadow-sm dark:bg-gray-700 dark:divide-gray-600"
+          id="user-dropdown">
+          <div class="px-4 py-3">
+            <span class="block text-sm text-gray-900 dark:text-white">Bonnie Green</span>
+            <span class="block text-sm  text-gray-500 truncate dark:text-gray-400">bonnie@gmail.com</span>
+          </div>
+          <ul class="py-2" aria-labelledby="user-menu-button">
+            <li>
+              <a href="#"
+                class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 dark:hover:bg-gray-600 dark:text-gray-200 dark:hover:text-white">Dashboard</a>
+            </li>
+            <li>
+              <a href="#"
+                class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 dark:hover:bg-gray-600 dark:text-gray-200 dark:hover:text-white">Settings</a>
+            </li>
+
+            <li>
+              <a href="#"
+                class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 dark:hover:bg-gray-600 dark:text-gray-200 dark:hover:text-white">Sign
+                out</a>
+            </li>
+          </ul>
+        </div>
+
+
+        <button data-collapse-toggle="navbar-user" type="button"
+          class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-gray-500 rounded-lg md:hidden hover:bg-gray-100   dark:text-gray-400 dark:hover:bg-gray-700 dark:focus:ring-gray-600"
+          aria-controls="navbar-user" aria-expanded="false">
+          <span class="sr-only">Open main menu</span>
+          <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 17 14">
+            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="M1 1h15M1 7h15M1 13h15" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- center -->
+
+      <div class="items-center justify-between hidden w-full   md:flex md:w-auto md:order-1" id="navbar-user">
+        <ul
+          class="flex md:items-center flex-col font-medium p-4   md:p-0 mt-4 border border-gray-100 rounded-lg md:space-x-8 rtl:space-x-reverse md:flex-row md:mt-0 md:border-0    dark:border-gray-700">
+          <li>
+            <a href="index.html"
+              class="block py-2 px-3 text-accent-gold bg-transparent rounded-sm md:bg-transparent  md:p-0 md:dark:text-dark-text border-b-2 dark:border-dark-text"
+              aria-current="page">Home</a>
+          </li>
+          <li>
+            <a href="#"
+              class="block py-2 px-3  hover:bg-gray-100 text-gray-900 md:hover:bg-transparent md:hover:text-accent-gold md:p-0 dark:text-white md:dark:hover:text- dark:hover:bg-gray-700 dark:hover:text-dark-text md:dark:hover:bg-transparent dark:border-gray-700">About
+              Us</a>
+          </li>
+          <li>
+            <a href="#"
+              class="block py-2 px-3  hover:bg-gray-100 text-gray-900 md:hover:bg-transparent md:hover:text-accent-gold md:p-0 dark:text-white md:dark:hover:text- dark:hover:bg-gray-700 dark:hover:text-dark-text md:dark:hover:bg-transparent dark:border-gray-700">
+              Projects</a>
+          </li>
+          <li>
+            <a href="#"
+              class="block py-2 px-3  hover:bg-gray-100 text-gray-900 md:hover:bg-transparent md:hover:text-accent-gold md:p-0 dark:text-white md:dark:hover:text- dark:hover:bg-gray-700 dark:hover:text-dark-text md:dark:hover:bg-transparent dark:border-gray-700">
+              Pricing</a>
+          </li>
+          <li>
+            <a href="#"
+              class="block py-2 px-3  hover:bg-gray-100 text-gray-900 md:hover:bg-transparent md:hover:text-accent-gold md:p-0 dark:text-white md:dark:hover:text- dark:hover:bg-gray-700 dark:hover:text-dark-text md:dark:hover:bg-transparent dark:border-gray-700">
+              Mentors</a>
+          </li>
+          <li>
+            <a href="#"
+              class="block py-2 px-3  hover:bg-gray-100 text-gray-900 md:hover:bg-transparent md:hover:text-accent-gold md:p-0 dark:text-white md:dark:hover:text- dark:hover:bg-gray-700 dark:hover:text-dark-text md:dark:hover:bg-transparent dark:border-gray-700">
+              Courses</a>
+          </li>
+
+          <li>
+            <button id="theme-toggle" type="button"
+              class="text-gray-500 dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-700  rounded-2xl  text-sm py-1 px-3 block">
+              <svg id="theme-toggle-dark-icon" class="hidden w-5 h-5" fill="currentColor" viewBox="0 0 20 20"
+                xmlns="http://www.w3.org/2000/svg">
+                <path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path>
+              </svg>
+              <svg id="theme-toggle-light-icon" class="hidden w-5 h-5" fill="currentColor" viewBox="0 0 20 20"
+                xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z"
+                  fill-rule="evenodd" clip-rule="evenodd"></path>
+              </svg>
+            </button>
+          </li>
+
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- start hero -->
+  <div class="header bg-gray-100 dark:bg-dark-card ">
+    <div class="container max-w-screen-xl mx-auto md:p-5 md:pb-0 pb-0 p-3">
+
+
+      <!-- start Breadcrumb -->
+      <nav class="flex md:ms-5 ms-3 mb-5" aria-label="Breadcrumb">
+        <ol class="inline-flex items-center space-x-1 md:space-x-2 rtl:space-x-reverse">
+          <li class="inline-flex items-center">
+            <a href="#"
+              class="inline-flex items-center text-sm font-medium text-gray-700 hover:text-blue-600 dark:text-gray-200 dark:hover:text-white">
+              <svg class="w-3 h-3 me-2.5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor"
+                viewBox="0 0 20 20">
+                <path
+                  d="m19.707 9.293-2-2-7-7a1 1 0 0 0-1.414 0l-7 7-2 2a1 1 0 0 0 1.414 1.414L2 10.414V18a2 2 0 0 0 2 2h3a1 1 0 0 0 1-1v-4a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v4a1 1 0 0 0 1 1h3a2 2 0 0 0 2-2v-7.586l.293.293a1 1 0 0 0 1.414-1.414Z" />
+              </svg>
+              Home
+            </a>
+          </li>
+          <li>
+            <div class="flex items-center">
+              <svg class="rtl:rotate-180 w-3 h-3 text-gray-400 mx-1" aria-hidden="true"
+                xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 6 10">
+                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="m1 9 4-4-4-4" />
+              </svg>
+              <a href="#"
+                class="ms-1 text-sm font-medium text-gray-700 hover:text-blue-600 md:ms-2 dark:text-gray-200 dark:hover:text-white">Interior
+                Design</a>
+            </div>
+          </li>
+          <li aria-current="page">
+            <div class="flex items-center">
+              <svg class="rtl:rotate-180 w-3 h-3 text-gray-400 mx-1" aria-hidden="true"
+                xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 6 10">
+                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="m1 9 4-4-4-4" />
+              </svg>
+              <span class="ms-1 text-sm font-medium text-gray-500 md:ms-2 dark:text-gray-200">Interior Design 1</span>
+            </div>
+          </li>
+        </ol>
+      </nav>
+      <!-- end Breadcrumb -->
+
+      <section>
+        <div class="grid grid-cols-1 md:grid-cols-3 ms-3 gap-5  md:ms-5 md:mt-7  ">
+          <div class="col-start-1 md:col-end-3 self-end mb-24">
+            <h2 class="text-3xl dark:text-accent-gold mb-5 text-dark-background ">
+              Interior Design 1: Fundamentals of Space & Style
+            </h2>
+            <h3 class="mb-5 dark:text-dark-text text-primary-blue">A course by Lina Al-Khoury</h3>
+            <div class="flex gap-3">
+              <div class="flex gap-1 ">
+                <i class="fa-solid fa-calendar-days text-xl text-accent-gold "></i>
+                <p class="text-dark-border dark:text-gray-300">Mars/2025</p>
+              </div>
+              <div class="flex gap-1">
+                <i class="fa-solid fa-book text-xl text-accent-gold"></i>
+                <p class="text-dark-border dark:text-gray-300">24 lessons</p>
+              </div>
+              <div class="flex gap-1">
+                <i class="fa-solid fa-language text-xl text-accent-gold"></i>
+                <p class="text-dark-border dark:text-gray-300">English</p>
+              </div>
+            </div>
+          </div>
+          <div class="">
+            <img src="assets/image/inner-desing-course.png" class="md:h-[310px] w-full rounded-t-[4px]" alt="">
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </div>
+
+
+  <!-- end hero -->
+
+
+  <!-- start body -->
+  <div class="content container max-w-screen-xl mx-auto md:p-5 md:py-0 py-0 p-3">
+    <!-- start the desc -->
+    <section>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 ms-3   md:ms-5  gap-5  ">
+        <div class="col-start-1 md:col-end-3 order-2 md:order-1">
+
+          <div class="mb-4 border-b border-gray-200 dark:border-gray-700">
+            <ul class="flex flex-wrap -mb-px text-sm font-medium text-center" id="default-styled-tab"
+              data-tabs-toggle="#default-styled-tab-content"
+              data-tabs-active-classes="text-dark-background hover:text-primary-blue dark:text-accent-gold dark:hover:text-primary-blue border-dark-background hover:border-primary-blue dark:border-accent-gold dark:hover:border-primary-blue"
+              data-tabs-inactive-classes="dark:border-transparent text-gray-500 hover:text-gray-600 dark:text-gray-400 border-gray-100 hover:border-gray-300 dark:border-gray-700 dark:hover:text-gray-300"
+              role="tablist">
+
+
+              <li class="me-2" role="presentation">
+                <button class="inline-block p-4 border-b-2 rounded-t-lg" id="profile-styled-tab"
+                  data-tabs-target="#styled-profile" type="button" role="tab" aria-controls="profile"
+                  aria-selected="false">Description</button>
+              </li>
+
+
+
+              <li class="me-2" role="presentation">
+                <button
+                  class="inline-block p-4 border-b-2 rounded-t-lg hover:text-gray-600 hover:border-gray-300 dark:hover:text-gray-300"
+                  id="dashboard-styled-tab" data-tabs-target="#styled-dashboard" type="button" role="tab"
+                  aria-controls="dashboard" aria-selected="false">Curriculum</button>
+              </li>
+
+
+
+
+              <li role="presentation">
+                <button
+                  class="inline-block p-4 border-b-2 rounded-t-lg hover:text-gray-600 hover:border-gray-300 dark:hover:text-gray-300"
+                  id="contacts-styled-tab" data-tabs-target="#styled-contacts" type="button" role="tab"
+                  aria-controls="contacts" aria-selected="false">instructor</button>
+              </li>
+
+
+            </ul>
+          </div>
+
+          <div id="default-styled-tab-content">
+
+
+            <div class="hidden p-4 rounded-lg bg-gray-50 dark:bg-transparent" id="styled-profile" role="tabpanel"
+              aria-labelledby="profile-tab">
+
+              <p class="text-[16px] text-gray-500 dark:text-gray-400">Embark on your journey into the world of interior
+                design with "Interior Design 1: Fundamentals of Space & Style." This comprehensive course is tailored
+                for beginners and aspiring designers, covering all the essential basics needed to understand and create
+                beautiful and functional interior spaces. You will learn how to integrate colors, lighting, materials,
+                and furniture to craft environments that reflect personality and meet functional needs. By the end of
+                this course, you will possess the tools and knowledge necessary to transform any space into a work of
+                art</p>
+
+
+              <div class="mt-10">
+                <h2
+                  class="dark:text-accent-gold text-dark-background text-2xl border-b border-dark-background dark:border-accent-gold w-fit pb-2 ">
+                  What you'll learn</h2>
+                <div class="flex flex-nowrap gap-5 flex-col md:flex-row mt-4">
+                  <ul class="flex flex-col gap-3 md:w-[55%]">
+                    <li class="flex items-top gap-2 ">
+                      <i class="fa-solid fa-circle-check text-xl dark:text-dark-card text-accent-gold pt-1"></i>
+                      <p class="dark:text-dark-text">Understand the core principles of interior design.</p>
+                    </li>
+                    <li class="flex items-top gap-2">
+                      <i class="fa-solid fa-circle-check text-xl dark:text-dark-card text-accent-gold pt-1"></i>
+                      <p class="dark:text-dark-text">How to use color theory and apply it in decoration.</p>
+                    </li>
+                    <li class="flex items-top gap-2">
+                      <i class="fa-solid fa-circle-check text-xl dark:text-dark-card text-accent-gold pt-1"></i>
+                      <p class="dark:text-dark-text">The importance of lighting and its impact on mood and function.</p>
+                    </li>
+                    <li class="flex items-top gap-2">
+                      <i class="fa-solid fa-circle-check text-xl dark:text-dark-card text-accent-gold pt-1"></i>
+                      <p class="dark:text-dark-text">Selecting appropriate materials and fabrics for each space.</p>
+                    </li>
+                  </ul>
+                  <ul class="flex flex-col gap-3 mr-2 md:w-[45%]">
+                    <li class="flex items-top gap-2">
+                      <i class="fa-solid fa-circle-check text-xl dark:text-dark-card text-accent-gold pt-1"></i>
+                      <p class="dark:text-dark-text">Effectively planning and arranging furniture.</p>
+                    </li>
+                    <li class="flex items-top gap-2">
+                      <i class="fa-solid fa-circle-check text-xl dark:text-dark-card text-accent-gold pt-1"></i>
+                      <p class="dark:text-dark-text">Identify different interior design styles.</p>
+                    </li>
+                    <li class="flex items-top gap-2">
+                      <i class="fa-solid fa-circle-check text-xl dark:text-dark-card text-accent-gold pt-1"></i>
+                      <p class="dark:text-dark-text">Develop an artistic eye for appreciating beauty and balance in
+                        design.</p>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <img src="assets/image/inner-design-hero.jpg" class="mt-8 w-full md:h-[600px] rounded-2xl" alt="">
+              <div>
+                <h2
+                  class="dark:text-accent-gold my-3 text-dark-background text-2xl border-b border-dark-background dark:border-accent-gold w-fit pb-2 ">
+                  Requirements</h2>
+                <ul class="flex flex-col gap-3">
+
+                  <li class="flex gap-1 ">
+                    <i class="fa-solid fa-circle-dot text-xl dark:text-dark-card text-accent-gold pt-1"></i>
+                    <p class="text-lg dark:text-dark-text self-end"> No prior requirements, just a passion for design
+                      and creativity.
+                    </p>
+                  </li>
+                  <li class="flex gap-1 ">
+                    <i class="fa-solid fa-circle-dot text-xl dark:text-dark-card text-accent-gold pt-1"></i>
+                    <p class="text-lg dark:text-dark-text self-end"> A computer or tablet to access the content.
+                    </p>
+                  </li>
+                  <li class="flex gap-1 ">
+                    <i class="fa-solid fa-circle-dot text-xl dark:text-dark-card text-accent-gold pt-1"></i>
+                    <p class="text-lg dark:text-dark-text self-end"> A notebook and basic drawing tools (optional).
+                    </p>
+                  </li>
+
+                </ul>
+              </div>
+
+              <div class="mb-3">
+                <h2
+                  class="dark:text-accent-gold my-3 text-dark-background text-2xl border-b border-dark-background dark:border-accent-gold w-fit pb-2 ">
+                  Who this course is for:</h2>
+                <ul class="flex flex-col gap-3 ">
+
+                  <li class="flex gap-1 ">
+                    <i class="fa-solid fa-circle-dot text-xl dark:text-dark-card text-accent-gold pt-1"></i>
+                    <p class="text-lg dark:text-dark-text self-end"> Beginners who want to learn the basics of interior
+                      design.
+                    </p>
+                  </li>
+                  <li class="flex gap-1 ">
+                    <i class="fa-solid fa-circle-dot text-xl dark:text-dark-card text-accent-gold pt-1"></i>
+                    <p class="text-lg dark:text-dark-text self-end">Students considering a career in interior design.
+                    </p>
+                  </li>
+                  <li class="flex gap-1 ">
+                    <i class="fa-solid fa-circle-dot text-xl dark:text-dark-card text-accent-gold pt-1"></i>
+                    <p class="text-lg dark:text-dark-text self-end">Anyone interested in renovating their home or
+                      understanding how designers work.
+                    </p>
+                  </li>
+                  <li class="flex gap-1 ">
+                    <i class="fa-solid fa-circle-dot text-xl dark:text-dark-card text-accent-gold pt-1"></i>
+                    <p class="text-lg dark:text-dark-text self-end">Homeowners looking to enhance their decorating
+                      skills.
+                    </p>
+                  </li>
+
+                </ul>
+              </div>
+
+
+            </div>
+
+
+
+
+            <div class="hidden Curriculum dark:Curriculum-dark p-4 rounded-lg bg-gray-50 dark:bg-transparent"
+              id="styled-dashboard" role="tabpanel" aria-labelledby="dashboard-tab">
+
+
+              <div id="accordion-flush" data-accordion="collapse"
+                data-active-classes="bg-white dark:bg-gray-700 text-gray-900 dark:text-white"
+                data-inactive-classes="text-gray-500 dark:text-gray-400">
+                <!-- 1 -->
+                <h2 id="accordion-flush-heading-1">
+                  <button type="button"
+                    class="flex items-center justify-between w-full py-5 px-3 font-medium rtl:text-right text-gray-500 border-b border-gray-200 dark:border-gray-700 dark:text-gray-400 gap-3"
+                    data-accordion-target="#accordion-flush-body-1" aria-expanded="true"
+                    aria-controls="accordion-flush-body-1">
+                    <span>Section 1: Introduction to Interior Design</span>
+                    <svg data-accordion-icon class="w-3 h-3 rotate-180 shrink-0" aria-hidden="true"
+                      xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 10 6">
+                      <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M9 5 5 1 1 5" />
+                    </svg>
+                  </button>
+                </h2>
+                <div id="accordion-flush-body-1" class="hidden" aria-labelledby="accordion-flush-heading-1">
+                  <div class="py-5 border-b border-gray-200 dark:border-gray-700">
+                    <ul class="flex flex-col gap-4">
+                      <li class="flex items-top justify-between flex-col md:flex-row ">
+
+                        <div class="flex gap-2">
+                          <i class="fa-solid fa-file text-xl dark:text-dark-card text-accent-gold pt-1"></i>
+                          <a href="#" class="dark:text-dark-text">Lesson 1: What is Interior Design? Definitions and key
+                            concepts.</a>
+                        </div>
+                        <div class=" ">
+                          <p class="text-gray-400">45 Minutes</p>
+                        </div>
+                      </li>
+                      <li class="flex items-top justify-between flex-col md:flex-row ">
+                        <div class="flex gap-2">
+                          <i class="fa-solid fa-file text-xl dark:text-dark-card text-accent-gold pt-1"></i>
+                          <a href="#" class="dark:text-dark-text">Lesson 2: History and evolution of interior
+                            design.</a>
+                        </div>
+                        <div class=" ">
+                          <p class="text-gray-400">18 Minutes</p>
+                        </div>
+                      </li>
+                      <li class="flex items-top justify-between flex-col md:flex-row ">
+                        <div class="flex gap-2">
+                          <i class="fa-solid fa-file text-xl dark:text-dark-card text-accent-gold pt-1"></i>
+                          <a href="#" class="dark:text-dark-text">Lesson 3: The role of an interior designer.</a>
+                        </div>
+                        <div class=" ">
+                          <p class="text-gray-400">28 Minutes</p>
+                        </div>
+                      </li>
+                    </ul>
+
+                  </div>
+                </div>
+
+                <!-- 2 -->
+                <h2 id="accordion-flush-heading-2">
+                  <button type="button"
+                    class="flex items-center justify-between w-full py-5 px-3 font-medium rtl:text-right text-gray-500 border-b border-gray-200 dark:border-gray-700 dark:text-gray-400 gap-3"
+                    data-accordion-target="#accordion-flush-body-2" aria-expanded="true"
+                    aria-controls="accordion-flush-body-2">
+                    <span>Section 2: Design Principles and Elements</span>
+                    <svg data-accordion-icon class="w-3 h-3 rotate-180 shrink-0" aria-hidden="true"
+                      xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 10 6">
+                      <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M9 5 5 1 1 5" />
+                    </svg>
+                  </button>
+                </h2>
+
+                <div id="accordion-flush-body-2" class="hidden" aria-labelledby="accordion-flush-heading-2">
+                  <div class="py-5 border-b border-gray-200 dark:border-gray-700">
+                    <ul class="flex flex-col gap-4">
+                      <li class="flex items-top justify-between flex-col md:flex-row ">
+                        <div class="flex gap-2">
+                          <i class="fa-solid fa-file text-xl dark:text-dark-card text-accent-gold pt-1"></i>
+                          <a href="#" class="dark:text-dark-text">Lesson 4: Line, form, and space.</a>
+                        </div>
+                        <div class=" ">
+                          <p class="text-gray-400">31 Minutes</p>
+                        </div>
+                      </li>
+                      <li class="flex items-top justify-between flex-col md:flex-row ">
+                        <div class="flex gap-2">
+                          <i class="fa-solid fa-file text-xl dark:text-dark-card text-accent-gold pt-1"></i>
+                          <a href="#" class="dark:text-dark-text">Lesson 5: Balance, rhythm, and unity.</a>
+                        </div>
+                        <div class=" ">
+                          <p class="text-gray-400">29 Minutes</p>
+                        </div>
+                      </li>
+                      <li class="flex items-top justify-between flex-col md:flex-row ">
+                        <div class="flex gap-2">
+                          <i class="fa-solid fa-file text-xl dark:text-dark-card text-accent-gold pt-1"></i>
+                          <a href="#" class="dark:text-dark-text">Lesson 6: Proportion, scale, and emphasis.</a>
+                        </div>
+                        <div class=" ">
+                          <p class="text-gray-400">35 Minutes</p>
+                        </div>
+                      </li>
+                    </ul>
+
+                  </div>
+                </div>
+
+
+
+                <!-- 3 -->
+                <h2 id="accordion-flush-heading-3">
+                  <button type="button"
+                    class="flex items-center justify-between w-full py-5 px-3 font-medium rtl:text-right text-gray-500 border-b border-gray-200 dark:border-gray-700 dark:text-gray-400 gap-3"
+                    data-accordion-target="#accordion-flush-body-3" aria-expanded="true"
+                    aria-controls="accordion-flush-body-3">
+                    <span>Section 3: Color Theory and Application</span>
+                    <svg data-accordion-icon class="w-3 h-3 rotate-180 shrink-0" aria-hidden="true"
+                      xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 10 6">
+                      <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M9 5 5 1 1 5" />
+                    </svg>
+                  </button>
+                </h2>
+
+                <div id="accordion-flush-body-3" class="hidden" aria-labelledby="accordion-flush-heading-3">
+                  <div class="py-5 border-b border-gray-200 dark:border-gray-700">
+                    <ul class="flex flex-col gap-4">
+                      <li class="flex items-top justify-between flex-col md:flex-row ">
+                        <div class="flex gap-2">
+                          <i class="fa-solid fa-file text-xl dark:text-dark-card text-accent-gold pt-1"></i>
+                          <a href="#" class="dark:text-dark-text">Lesson 7: The color wheel and basic terminology.
+
+                          </a>
+                        </div>
+                        <div class=" ">
+                          <p class="text-gray-400">31 Minutes</p>
+                        </div>
+                      </li>
+                      <li class="flex items-top justify-between flex-col md:flex-row ">
+                        <div class="flex gap-2">
+                          <i class="fa-solid fa-file text-xl dark:text-dark-card text-accent-gold pt-1"></i>
+                          <a href="#" class="dark:text-dark-text">Lesson 8: Color schemes and their psychological
+                            effects.</a>
+                        </div>
+                        <div class=" ">
+                          <p class="text-gray-400">32 Minutes</p>
+                        </div>
+                      </li>
+                      <li class="flex items-top justify-between flex-col md:flex-row ">
+                        <div class="flex gap-2">
+                          <i class="fa-solid fa-file text-xl dark:text-dark-card text-accent-gold pt-1"></i>
+                          <a href="#" class="dark:text-dark-text">Lesson 9: Selecting color palettes for different
+                            spaces.</a>
+                        </div>
+                        <div class=" ">
+                          <p class="text-gray-400">35 Minutes</p>
+                        </div>
+                      </li>
+                    </ul>
+
+                  </div>
+                </div>
+
+
+                <!-- 4 -->
+                <h2 id="accordion-flush-heading-4">
+                  <button type="button"
+                    class="flex items-center justify-between w-full py-5 px-3 font-medium rtl:text-right text-gray-500 border-b border-gray-200 dark:border-gray-700 dark:text-gray-400 gap-3"
+                    data-accordion-target="#accordion-flush-body-4" aria-expanded="true"
+                    aria-controls="accordion-flush-body-4">
+                    <span>Section 4: Lighting in Interior Design</span>
+                    <svg data-accordion-icon class="w-3 h-3 rotate-180 shrink-0" aria-hidden="true"
+                      xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 10 6">
+                      <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M9 5 5 1 1 5" />
+                    </svg>
+                  </button>
+                </h2>
+
+                <div id="accordion-flush-body-4" class="hidden" aria-labelledby="accordion-flush-heading-4">
+                  <div class="py-5 border-b border-gray-200 dark:border-gray-700">
+                    <ul class="flex flex-col gap-4">
+                      <li class="flex items-top justify-between flex-col md:flex-row ">
+                        <div class="flex gap-2">
+                          <i class="fa-solid fa-file text-xl dark:text-dark-card text-accent-gold pt-1"></i>
+                          <a href="#" class="dark:text-dark-text">Lesson 10: Types of lighting (natural and artificial).
+
+                          </a>
+                        </div>
+                        <div class=" ">
+                          <p class="text-gray-400">31 Minutes</p>
+                        </div>
+                      </li>
+                      <li class="flex items-top justify-between flex-col md:flex-row ">
+                        <div class="flex gap-2">
+                          <i class="fa-solid fa-file text-xl dark:text-dark-card text-accent-gold pt-1"></i>
+                          <a href="#" class="dark:text-dark-text">Lesson 11: Lighting planning to create different
+                          </a>
+                        </div>
+                        <div class=" ">
+                          <p class="text-gray-400">32 Minutes</p>
+                        </div>
+                      </li>
+                      <li class="flex items-top justify-between flex-col md:flex-row ">
+                        <div class="flex gap-2">
+                          <i class="fa-solid fa-file text-xl dark:text-dark-card text-accent-gold pt-1"></i>
+                          <a href="#" class="dark:text-dark-text">Lesson 12: Lighting fixtures and their aesthetics.
+                          </a>
+                        </div>
+                        <div class=" ">
+                          <p class="text-gray-400">35 Minutes</p>
+                        </div>
+                      </li>
+                    </ul>
+
+                  </div>
+                </div>
+
+                <!-- 5 -->
+                <h2 id="accordion-flush-heading-5">
+                  <button type="button"
+                    class="flex items-center justify-between w-full py-5 px-3 font-medium rtl:text-right text-gray-500 border-b border-gray-200 dark:border-gray-700 dark:text-gray-400 gap-3"
+                    data-accordion-target="#accordion-flush-body-5" aria-expanded="true"
+                    aria-controls="accordion-flush-body-5">
+                    <span>Section 5: Materials and Fabrics
+
+                    </span>
+                    <svg data-accordion-icon class="w-3 h-3 rotate-180 shrink-0" aria-hidden="true"
+                      xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 10 6">
+                      <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M9 5 5 1 1 5" />
+                    </svg>
+                  </button>
+                </h2>
+
+                <div id="accordion-flush-body-5" class="hidden" aria-labelledby="accordion-flush-heading-5">
+                  <div class="py-5 border-b border-gray-200 dark:border-gray-700">
+                    <ul class="flex flex-col gap-4">
+                      <li class="flex items-top justify-between flex-col md:flex-row ">
+                        <div class="flex gap-2">
+                          <i class="fa-solid fa-file text-xl dark:text-dark-card text-accent-gold pt-1"></i>
+                          <a href="#" class="dark:text-dark-text">Lesson 13: Woods, metals, and glass.
+
+                          </a>
+                        </div>
+                        <div class=" ">
+                          <p class="text-gray-400">31 Minutes</p>
+                        </div>
+                      </li>
+                      <li class="flex items-top justify-between flex-col md:flex-row ">
+                        <div class="flex gap-2">
+                          <i class="fa-solid fa-file text-xl dark:text-dark-card text-accent-gold pt-1"></i>
+                          <a href="#" class="dark:text-dark-text">Lesson 14: Types of fabrics and their uses.
+                          </a>
+                        </div>
+                        <div class=" ">
+                          <p class="text-gray-400">32 Minutes</p>
+                        </div>
+                      </li>
+                      <li class="flex items-top justify-between flex-col md:flex-row ">
+                        <div class="flex gap-2">
+                          <i class="fa-solid fa-file text-xl dark:text-dark-card text-accent-gold pt-1"></i>
+                          <a href="#" class="dark:text-dark-text">Lesson 15: Choosing durable and sustainable materials.
+                          </a>
+                        </div>
+                        <div class=" ">
+                          <p class="text-gray-400">35 Minutes</p>
+                        </div>
+                      </li>
+                    </ul>
+
+                  </div>
+                </div>
+
+                <!-- 6 -->
+                <h2 id="accordion-flush-heading-6">
+                  <button type="button"
+                    class="flex items-center justify-between w-full py-5 px-3 font-medium rtl:text-right text-gray-500 border-b border-gray-200 dark:border-gray-700 dark:text-gray-400 gap-3"
+                    data-accordion-target="#accordion-flush-body-6" aria-expanded="true"
+                    aria-controls="accordion-flush-body-6">
+                    <span>Section 6: Furniture Planning and Arrangement
+
+                    </span>
+                    <svg data-accordion-icon class="w-3 h-3 rotate-180 shrink-0" aria-hidden="true"
+                      xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 10 6">
+                      <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M9 5 5 1 1 5" />
+                    </svg>
+                  </button>
+                </h2>
+
+                <div id="accordion-flush-body-6" class="hidden" aria-labelledby="accordion-flush-heading-6">
+                  <div class="py-5 border-b border-gray-200 dark:border-gray-700">
+                    <ul class="flex flex-col gap-4">
+                      <li class="flex items-top justify-between flex-col md:flex-row ">
+                        <div class="flex gap-2">
+                          <i class="fa-solid fa-file text-xl dark:text-dark-card text-accent-gold pt-1"></i>
+                          <a href="#" class="dark:text-dark-text">Lesson 16: Measuring and planning spaces.
+
+                          </a>
+                        </div>
+                        <div class=" ">
+                          <p class="text-gray-400">31 Minutes</p>
+                        </div>
+                      </li>
+                      <li class="flex items-top justify-between flex-col md:flex-row ">
+                        <div class="flex gap-2">
+                          <i class="fa-solid fa-file text-xl dark:text-dark-card text-accent-gold pt-1"></i>
+                          <a href="#" class="dark:text-dark-text">Lesson 17: Selecting the right furniture for function
+                            and aesthetics.
+
+
+                          </a>
+                        </div>
+                        <div class=" ">
+                          <p class="text-gray-400">32 Minutes</p>
+                        </div>
+                      </li>
+                      <li class="flex items-top justify-between flex-col md:flex-row ">
+                        <div class="flex gap-2">
+                          <i class="fa-solid fa-file text-xl dark:text-dark-card text-accent-gold pt-1"></i>
+                          <a href="#" class="dark:text-dark-text">Lesson 18: The art of furniture arrangement.
+                          </a>
+                        </div>
+                        <div class=" ">
+                          <p class="text-gray-400">35 Minutes</p>
+                        </div>
+                      </li>
+                    </ul>
+
+                  </div>
+                </div>
+
+
+                <!-- 7 -->
+                <h2 id="accordion-flush-heading-7">
+                  <button type="button"
+                    class="flex items-center justify-between w-full py-5 px-3 font-medium rtl:text-right text-gray-500 border-b border-gray-200 dark:border-gray-700 dark:text-gray-400 gap-3"
+                    data-accordion-target="#accordion-flush-body-7" aria-expanded="true"
+                    aria-controls="accordion-flush-body-7">
+                    <span>Section 7: Popular Interior Design Styles
+
+                    </span>
+                    <svg data-accordion-icon class="w-3 h-3 rotate-180 shrink-0" aria-hidden="true"
+                      xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 10 6">
+                      <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M9 5 5 1 1 5" />
+                    </svg>
+                  </button>
+                </h2>
+
+                <div id="accordion-flush-body-7" class="hidden" aria-labelledby="accordion-flush-heading-7">
+                  <div class="py-5 border-b border-gray-200 dark:border-gray-700">
+                    <ul class="flex flex-col gap-4">
+                      <li class="flex items-top justify-between flex-col md:flex-row ">
+                        <div class="flex gap-2">
+                          <i class="fa-solid fa-file text-xl dark:text-dark-card text-accent-gold pt-1"></i>
+                          <a href="#" class="dark:text-dark-text">Lesson 19: Classical and contemporary styles.
+
+                          </a>
+                        </div>
+                        <div class=" ">
+                          <p class="text-gray-400">31 Minutes</p>
+                        </div>
+                      </li>
+                      <li class="flex items-top justify-between flex-col md:flex-row ">
+                        <div class="flex gap-2">
+                          <i class="fa-solid fa-file text-xl dark:text-dark-card text-accent-gold pt-1"></i>
+                          <a href="#" class="dark:text-dark-text">Lesson 20: Scandinavian, industrial, and bohemian
+                            design.
+
+
+                          </a>
+                        </div>
+                        <div class=" ">
+                          <p class="text-gray-400">32 Minutes</p>
+                        </div>
+                      </li>
+                      <li class="flex items-top justify-between flex-col md:flex-row ">
+                        <div class="flex gap-2">
+                          <i class="fa-solid fa-file text-xl dark:text-dark-card text-accent-gold pt-1"></i>
+                          <a href="#" class="dark:text-dark-text">Lesson 21: How to develop your personal style.
+                          </a>
+                        </div>
+                        <div class=" ">
+                          <p class="text-gray-400">35 Minutes</p>
+                        </div>
+                      </li>
+                    </ul>
+
+                  </div>
+                </div>
+
+
+
+                <!-- 8 -->
+                <h2 id="accordion-flush-heading-8">
+                  <button type="button"
+                    class="flex items-center justify-between w-full py-5 px-3 font-medium rtl:text-right text-gray-500 border-b border-gray-200 dark:border-gray-700 dark:text-gray-400 gap-3"
+                    data-accordion-target="#accordion-flush-body-8" aria-expanded="true"
+                    aria-controls="accordion-flush-body-8">
+                    <span>Section 8: Practical Projects and Tips
+
+                    </span>
+                    <svg data-accordion-icon class="w-3 h-3 rotate-180 shrink-0" aria-hidden="true"
+                      xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 10 6">
+                      <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M9 5 5 1 1 5" />
+                    </svg>
+                  </button>
+                </h2>
+
+                <div id="accordion-flush-body-8" class="hidden" aria-labelledby="accordion-flush-heading-8">
+                  <div class="py-5 border-b border-gray-200 dark:border-gray-700">
+                    <ul class="flex flex-col gap-4">
+                      <li class="flex items-top justify-between flex-col md:flex-row ">
+                        <div class="flex gap-2">
+                          <i class="fa-solid fa-file text-xl dark:text-dark-card text-accent-gold pt-1"></i>
+                          <a href="#" class="dark:text-dark-text">Lesson 22: Living room design project.
+
+                          </a>
+                        </div>
+                        <div class=" ">
+                          <p class="text-gray-400">31 Minutes</p>
+                        </div>
+                      </li>
+                      <li class="flex items-top justify-between flex-col md:flex-row ">
+                        <div class="flex gap-2">
+                          <i class="fa-solid fa-file text-xl dark:text-dark-card text-accent-gold pt-1"></i>
+                          <a href="#" class="dark:text-dark-text">Lesson 23: Bedroom design project.
+
+
+                          </a>
+                        </div>
+                        <div class=" ">
+                          <p class="text-gray-400">32 Minutes</p>
+                        </div>
+                      </li>
+                      <li class="flex items-top justify-between flex-col md:flex-row ">
+                        <div class="flex gap-2">
+                          <i class="fa-solid fa-file text-xl dark:text-dark-card text-accent-gold pt-1"></i>
+                          <a href="#" class="dark:text-dark-text">Lesson 24: Tips and tricks from professional
+                            designers.
+                          </a>
+                        </div>
+                        <div class=" ">
+                          <p class="text-gray-400">35 Minutes</p>
+                        </div>
+                      </li>
+                    </ul>
+
+                  </div>
+                </div>
+
+
+
+
+
+              </div>
+
+
+
+            </div>
+
+
+            <div class="hidden p-4 rounded-lg bg-gray-50 dark:bg-transparent" id="styled-contacts" role="tabpanel"
+              aria-labelledby="contacts-tab">
+              <h2 class="text-2xl dark:text-dark-card text-dark-primary-blue">Lina Al-Khoury</h2>
+              <div class="flex gap-5 items-center">
+                <img src="assets/image/teacher.png" class="size-56 rounded-full mt-10 ml-5" alt="">
+                <div class="flex gap-1">
+                  <i class="fa-solid fa-users mt-1 text-accent-gold "></i>
+                  <p class="text-gray-600 dark:text-dark-text">364 Student</p>
+                </div>
+                <div class="h-[26px] w-0.5 bg-gray-400"></div>
+                <div class="flex gap-1">
+                  <i class="fa-solid fa-folder-open text-accent-gold mt-1"></i>
+                  <p class="text-gray-600 dark:text-dark-text">19 Courses</p>
+                </div>
+              </div>
+              <h2 class="text-gray-600 dark:text-dark-text text-lg mt-9 ml-5">Award-Winning Interior Designer & Educator
+              </h2>
+              <div class="social text-dark-border dark:text-dark-secondary-blue w-fit mt-5 mx-auto text-xl">
+                <a href=""><i class="fa-brands fa-facebook"></i></a>
+                <a href=""><i class="fa-brands fa-x-twitter"></i></a>
+                <a href=""><i class="fa-brands fa-instagram"></i></a>
+                <a href=""><i class="fa-brands fa-linkedin"></i></a>
+
+
+              </div>
+            </div>
+
+          </div>
+
+
+
+
+
+
+        </div>
+
+
+
+        <div class="bg-gray-100 dark:bg-dark-card  h-fit pb-10 rounded-b-[15px] order-1 md:order-2">
+          <h2 class="pl-5 pt-5 text-center text-[#fd202be9] text-4xl">150$</h2>
+          <button class="bg-primary-blue dark:bg-accent-gold  p-2 w-[80%] mt-5 mx-10 rounded-[10px] cursor-pointer hover:opacity-85 transition-[3s] ">Enroll now</button>
+          <div class="flex flex-col gap-3 mt-8 ml-4">
+            <div class="flex gap-1">
+              <i class="fa-solid fa-thumbs-up text-dark-border  mt-0.5 text-lg dark:text-dark-text"></i>
+              <p class="dark:text-dark-text text-dark-background">100% positive reviews</p>
+            </div>
+            <div class="flex gap-1">
+              <i class="fa-solid fa-user text-dark-border mt-0.5 text-lg dark:text-dark-text"></i>
+              <p class="dark:text-dark-text text-dark-background">76 Students</p>
+            </div>
+            <div class="flex gap-1">
+              <i class="fa-solid fa-file text-dark-border mt-0.5 text-lg dark:text-dark-text"></i>
+              <p class="dark:text-dark-text text-dark-background">24 lessons</p>
+            </div>
+            <div class="flex gap-1">
+              <i class="fa-solid fa-clock text-dark-border mt-0.5 text-lg dark:text-dark-text"></i>
+              <p class="dark:text-dark-text text-dark-background">3 quizes</p>
+            </div>
+            <div class="flex gap-1">
+              <i class="fa-solid fa-pen text-dark-border mt-0.5 text-lg dark:text-dark-text"></i>
+              <p class="dark:text-dark-text text-dark-background">assessments : Yes</p>
+            </div>
+            <div class="flex gap-1">
+              <i class="fa-solid fa-language text-dark-border mt-0.5 text-lg dark:text-dark-text"></i>
+              <p class="dark:text-dark-text text-dark-background">English</p>
+            </div>
+
+            <div class="flex gap-1">
+              <i class="fa-solid fa-infinity text-dark-border mt-0.5 text-lg dark:text-dark-text"></i>
+              <p class="dark:text-dark-text text-dark-background">unlimited access forever</p>
+            </div>
+            <div class="flex gap-1">
+              <i class="fa-solid fa-chart-simple text-dark-border mt-0.5 text-lg dark:text-dark-text"></i>
+              <p class="dark:text-dark-text text-dark-background">skill level: all levels</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section>
+    <!-- end the desc -->
+
+
+    <!-- start reviews -->
+    <section class="grid grid-cols-1 md:grid-cols-3 ms-3   md:ms-5  gap-5">
+      <div class="reviews   col-start-1 md:col-end-3 ">
+        <h2 class="text-4xl text-dark-background dark:text-accent-gold my-6">Reviews</h2>
+        <div>
+
+          <div class="flex gap-2 ">
+            <h3 class="text-xl ms-2 mb-6 dark:text-dark-text text-gray-400">120 </h3>
+
+            <i class="fa-solid fa-star text-xl mb-2 dark:text-dark-card mt-1 text-accent-gold "></i>
+            <i class="fa-solid fa-star text-xl mb-2 dark:text-dark-card mt-1 text-accent-gold"></i>
+            <i class="fa-solid fa-star text-xl mb-2 dark:text-dark-card mt-1 text-accent-gold"></i>
+            <i class="fa-solid fa-star text-xl mb-2 dark:text-dark-card mt-1 text-accent-gold"></i>
+            <i class="fa-regular fa-star text-xl mb-2 dark:text-dark-card mt-1 text-accent-gold"></i>
+
+          </div>
+        </div>
+        <div>
+
+          <div class="mb-3">
+            <div class="flex justify-between mb-1 ">
+              <span class="text-base font-medium text-primary-blue dark:text-accent-gold"> <i
+                  class="fa-solid fa-star text-primary-blue dark:text-accent-gold"></i> 5</span>
+
+              <span class="text-sm font-medium text-dark-background dark:text-dark-text">45%</span>
+            </div>
+            <div class="w-full bg-gray-200 rounded-[4px] h-3.5 dark:bg-gray-700 overflow-hidden ">
+              <div class="bg-primary-blue h-3.5 dark:bg-accent-gold" style="width: 45%"></div>
+            </div>
+
+          </div>
+
+
+          <div class="mb-3">
+            <div class="flex justify-between mb-1 ">
+              <span class="text-base font-medium text-primary-blue dark:text-accent-gold"> <i
+                  class="fa-solid fa-star text-primary-blue dark:text-accent-gold"></i> 4</span>
+
+              <span class="text-sm font-medium text-dark-background dark:text-dark-text">40%</span>
+            </div>
+            <div class="w-full bg-gray-200 rounded-[4px] h-3.5 dark:bg-gray-700 overflow-hidden ">
+              <div class="bg-primary-blue h-3.5 dark:bg-accent-gold" style="width: 40%"></div>
+            </div>
+
+          </div>
+          <div class="mb-3">
+            <div class="flex justify-between mb-1 ">
+              <span class="text-base font-medium text-primary-blue dark:text-accent-gold"> <i
+                  class="fa-solid fa-star text-primary-blue dark:text-accent-gold"></i> 3</span>
+
+              <span class="text-sm font-medium text-dark-background dark:text-dark-text">10%</span>
+            </div>
+            <div class="w-full bg-gray-200 rounded-[4px] h-3.5 dark:bg-gray-700 overflow-hidden ">
+              <div class="bg-primary-blue h-3.5 dark:bg-accent-gold" style="width: 10%"></div>
+            </div>
+
+          </div>
+          <div class="mb-3">
+            <div class="flex justify-between mb-1 ">
+              <span class="text-base font-medium text-primary-blue dark:text-accent-gold"> <i
+                  class="fa-solid fa-star text-primary-blue dark:text-accent-gold"></i> 2</span>
+
+              <span class="text-sm font-medium text-dark-background dark:text-dark-text">3%</span>
+            </div>
+            <div class="w-full bg-gray-200 rounded-[4px] h-3.5 dark:bg-gray-700 overflow-hidden ">
+              <div class="bg-primary-blue h-3.5 dark:bg-accent-gold" style="width: 3%"></div>
+            </div>
+
+          </div>
+
+          <div class="mb-3">
+            <div class="flex justify-between mb-1 ">
+              <span class="text-base font-medium text-primary-blue dark:text-accent-gold"> <i
+                  class="fa-solid fa-star text-primary-blue dark:text-accent-gold"></i> 1</span>
+
+              <span class="text-sm font-medium text-dark-background dark:text-dark-text">1%</span>
+            </div>
+            <div class="w-full bg-gray-200 rounded-[4px] h-3.5 dark:bg-gray-700 overflow-hidden ">
+              <div class="bg-primary-blue h-3.5 dark:bg-accent-gold" style="width: 1%"></div>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+
+    <!-- end reviews -->
+
+  </div>
+  <!-- end body -->
+
+
+
+ 
+  <section class="py-8 bg-gray-50 dark:bg-dark-background mt-16 relative">
+    <div class="mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl font-extrabold text-dark-background dark:text-accent-gold mb-8">Related Courses</h2>
+
+      <div class="swiper mySwiper relative ">
+        <div class="swiper-wrapper ">
+          <div class="swiper-slide ">
+            <div class="bg-white rounded-lg shadow-md overflow-hidden h-[400px] dark:bg-dark-card">
+              <img src="assets/image/color.png" alt="Advanced Color Theory" class="w-full h-48 object-cover">
+              <div class="p-4">
+                <span class="text-xs font-semibold text-accent-gold uppercase tracking-wide">Interior Design</span>
+                <h3 class="mt-2 text-md font-semibold text-dark-background">Advanced Color Theory </h3>
+                <p class="mt-1 text-sm dark:text-dark-text">Dr. Karim Hassan</p>
+                <div class="mt-3 flex items-center text-sm text-gray-500">
+                  <svg class="w-4 h-4 mr-1 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.746 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253">
+                    </path>
+                  </svg>
+                  18 Lessons
+                </div>
+                <button class="bg-primary-blue w-full text-center hover:bg-accent-gold p-2 rounded-2xl mt-2 transition-[1s] cursor-pointer">Explore now</button>
+
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide ">
+            <div class="bg-white rounded-lg shadow-md overflow-hidden  h-[400px] dark:bg-dark-card">
+              <img src="assets/image/inner-desing-swip.png" alt="Advanced Color Theory"
+                class="w-full h-48 object-cover">
+              <div class="p-4">
+                <span class="text-xs font-semibold text-accent-gold uppercase tracking-wide">Interior Design</span>
+                <h3 class="mt-2 text-md font-semibold text-dark-background">Sustainable Interior Design</h3>
+                <p class="mt-1 text-sm dark:text-dark-text">Dr. Bonnie Green</p>
+                <div class="mt-3 flex items-center text-sm text-gray-500">
+                  <svg class="w-4 h-4 mr-1 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.746 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253">
+                    </path>
+                  </svg>
+                  30 Lessons
+                </div>
+                                <button class="bg-primary-blue w-full text-center hover:bg-accent-gold p-2 rounded-2xl mt-2 transition-[1s] cursor-pointer">Explore now</button>
+
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide ">
+            <div class="bg-white rounded-lg shadow-md overflow-hidden  h-[400px] dark:bg-dark-card">
+              <img src="assets/image/kitchen.jpg" alt="Advanced Color Theory" class="w-full h-48 object-cover">
+              <div class="p-4">
+                <span class="text-xs font-semibold text-accent-gold uppercase tracking-wide">Interior Design</span>
+                <h3 class="mt-2 text-md font-semibold text-dark-background">Kitchen & Bath Design Mastery</h3>
+                <p class="mt-1 text-sm dark:text-dark-text">Dr. Omar Zaki
+
+                </p>
+                <div class="mt-3 flex items-center text-sm text-gray-500">
+                  <svg class="w-4 h-4 mr-1 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.746 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253">
+                    </path>
+                  </svg>
+                  25 Lessons
+                </div>
+                                <button class="bg-primary-blue w-full text-center hover:bg-accent-gold p-2 rounded-2xl mt-2 transition-[1s] cursor-pointer">Explore now</button>
+
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide ">
+            <div class="bg-white rounded-lg shadow-md overflow-hidden  h-[400px] dark:bg-dark-card">
+              <img src="assets/image/light.jpg" alt="Advanced Color Theory" class="w-full h-48 object-cover">
+              <div class="p-4">
+                <span class="text-xs font-semibold text-accent-gold uppercase tracking-wide">Interior Design</span>
+                <h3 class="mt-2 text-md font-semibold text-dark-background">Lighting Design Essentials</h3>
+                <p class="mt-1 text-sm dark:text-dark-text">Architect Ben Carter</p>
+                <div class="mt-3 flex items-center text-sm text-gray-500">
+                  <svg class="w-4 h-4 mr-1 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.746 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253">
+                    </path>
+                  </svg>
+                  12 Lessons
+                </div>
+                                <button class="bg-primary-blue w-full text-center hover:bg-accent-gold p-2 rounded-2xl mt-2 transition-[1s] cursor-pointer">Explore now</button>
+
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide ">
+            <div class="bg-white rounded-lg shadow-md overflow-hidden  h-[400px] dark:bg-dark-card">
+              <img src="assets/image/small-space.jpg" alt="Advanced Color Theory" class="w-full h-48 object-cover">
+              <div class="p-4">
+                <span class="text-xs font-semibold text-accent-gold uppercase tracking-wide">Interior Design</span>
+                <h3 class="mt-2 text-md font-semibold text-dark-background">Small Space Interior Design</h3>
+                <p class="mt-1 text-sm dark:text-dark-text">Designer Maya Khan </p>
+                <div class="mt-3 flex items-center text-sm text-gray-500">
+                  <svg class="w-4 h-4 mr-1 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.746 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253">
+                    </path>
+                  </svg>
+                  18 Lessons
+                </div>
+                <button class="bg-primary-blue w-full text-center hover:bg-accent-gold p-2 rounded-2xl mt-2 transition-[1s] cursor-pointer">Explore now</button>
+              </div>
+            </div>
+          </div>
+
+
+
+
+        </div>
+      </div>
+      <div class="swiper-button-prev text-indigo-600 left-4 md:left-8"></div>
+        <div class="swiper-button-next text-indigo-600 right-4 md:right-8"></div>
+  </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- < !--start footer-- > -->
+
+  <footer
+    class="pt-16 bg-primary-blue dark:inset-shadow-none inset-shadow-xs inset-shadow-black mt-[100px]   dark:bg-gradient-to-b from-dark-primary-blue to-dark-secondary-blue">
+    <div class="container mx-auto pb-6">
+      <div>
+        <h2
+          class="self-center text-center text-4xl font-semibold whitespace-nowrap text-text-logo dark:text-accent-gold first-letter:text-5xl">
+          Light<span class="text-5xl">H</span>ouse</h2>
+      </div>
+      <div class="items-center mt-8 justify-between  w-full    flex md:w-auto md:order-1">
+        <ul
+          class="flex items-center  font-medium px-4 md:p-8 mx-auto    mt-4   md:space-x-8 rtl:space-x-reverse md:flex-row md:mt-0     ">
+          <li>
+            <a href="index.html"
+              class="block py-2 px-2 md:px-3  text-xs md:text-xl text-accent-gold bg-transparent rounded-sm md:bg-transparent md:text-accent-gold md:p-0 md:dark:text-dark-text border-b-2 dark:border-dark-text"
+              aria-current="page">Home</a>
+          </li>
+          <li>
+            <a href="#"
+              class="block py- px-22md: px-3 text-xs md:text-xl  hover:bg-gray-100 text-gray-900 md:hover:bg-transparent md:hover:text-accent-gold md:p-0 dark:text-white md:dark:hover:text- dark:hover:bg-gray-700 dark:hover:text-dark-text md:dark:hover:bg-transparent dark:border-gray-700">About
+              Us</a>
+          </li>
+          <li>
+            <a href="#"
+              class="block py-2 px-2 md:px-3  text-xs md:text-xl hover:bg-gray-100 text-gray-900 md:hover:bg-transparent md:hover:text-accent-gold md:p-0 dark:text-white md:dark:hover:text- dark:hover:bg-gray-700 dark:hover:text-dark-text md:dark:hover:bg-transparent dark:border-gray-700">
+              Projects</a>
+          </li>
+          <li>
+            <a href="#"
+              class="block py-2 px-2 md:px-3  text-xs md:text-xl hover:bg-gray-100 text-gray-900 md:hover:bg-transparent md:hover:text-accent-gold md:p-0 dark:text-white md:dark:hover:text- dark:hover:bg-gray-700 dark:hover:text-dark-text md:dark:hover:bg-transparent dark:border-gray-700">
+              Pricing</a>
+          </li>
+          <li>
+            <a href="#"
+              class="block py-2 px-2 md:px-3  text-xs md:text-xl hover:bg-gray-100 text-gray-900 md:hover:bg-transparent md:hover:text-accent-gold md:p-0 dark:text-white md:dark:hover:text- dark:hover:bg-gray-700 dark:hover:text-dark-text md:dark:hover:bg-transparent dark:border-gray-700">
+              Mentors</a>
+          </li>
+          <li>
+            <a href="#"
+              class="block py-2 px-2 md:px-3  text-xs md:text-xl hover:bg-gray-100 text-gray-900 md:hover:bg-transparent md:hover:text-accent-gold md:p-0 dark:text-white md:dark:hover:text- dark:hover:bg-gray-700 dark:hover:text-dark-text md:dark:hover:bg-transparent dark:border-gray-700">
+              Courses</a>
+          </li>
+
+
+
+        </ul>
+      </div>
+      <div class="items-center md:mt-8 mt-2 justify-between  w-full  flex md:w-auto md:order-1">
+        <ul
+          class="flex md:items-center  font-medium p-4 mx-auto   md:p-0 mt-4   md:space-x-8 rtl:space-x-reverse  md:mt-0  gap-4   ">
+
+          <li class="text-2xl text-dark-text dark:text-dark-background  hover:text-accent-gold "><i
+              class="fa-brands fa-facebook"></i></li>
+          <li class="text-2xl text-dark-text  dark:text-dark-background hover:text-accent-gold "><i
+              class="fa-brands fa-whatsapp"></i></li>
+          <li class="text-2xl text-dark-text dark:text-dark-background  hover:text-accent-gold "><i
+              class="fa-brands fa-instagram"></i></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bg-dark-primary-blue py-3 ">
+      <h2 class="text-dark-text text-center">&copy; All Rights Reserved</h2>
+    </div>
+  </footer>
+
+
+  <!-- end footer-- > -->
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://unpkg.com/scrollreveal@4.0.0/dist/scrollreveal.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
+  <script src="assets/javascript/script.js"></script>
+</body>
+
+</html>

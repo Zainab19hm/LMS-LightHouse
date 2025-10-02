@@ -1,0 +1,1023 @@
+<!DOCTYPE html>
+<html lang="en" class="">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LightHouse | MainPage</title>
+  <!-- style css -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  
+  <link rel="icon" href="assets/image/logo.png">
+
+  <!-- Alexandra font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Alexandria:wght@100..900&family=Libertinus+Sans:ital,wght@0,400;0,700;1,400&family=Noto+Naskh+Arabic:wght@400..700&family=Readex+Pro:wght@160..700&display=swap"
+    rel="stylesheet">
+
+  <!-- font awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+  <!-- animation scroll -->
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+</head>
+
+<body class="dark:bg-dark-background ">
+
+
+  <!-- start nav  -->
+
+  <nav
+    class="z-1000 sticky top-0 bg-primary-blue dark:inset-shadow-none inset-shadow-xs inset-shadow-black   dark:bg-gradient-to-t from-dark-primary-blue to-dark-secondary-blue">
+    <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4 ">
+
+      <!-- left -->
+      <a href="index.html" class="flex items-center space-x-3 rtl:space-x-reverse">
+        <img src="assets/image/logo.png" class="h-[75px] w-[75px] mb-2 " alt=" Logo" />
+        <span
+          class="self-center text-2xl font-semibold whitespace-nowrap text-text-logo dark:text-accent-gold first-letter:text-3xl">Light<span
+            class="text-3xl">H</span>ouse</span>
+      </a>
+
+      <!-- right -->
+      <div class="flex items-center md:order-2 space-x-3 md:space-x-0 rtl:space-x-reverse">
+        <button type="button" class="flex text-sm bg-gray-800 rounded-full md:me-0 " id="user-menu-button"
+          aria-expanded="false" data-dropdown-toggle="user-dropdown" data-dropdown-placement="bottom">
+          <span class="sr-only">Open user menu</span>
+          <img class="w-10 h-10 rounded-full" src="assets/image/98871e91476a2a59e755bc4727ec5e63.png" alt="user photo">
+        </button>
+        <!-- Dropdown menu -->
+        <div
+          class="z-50 hidden my-4 text-base list-none bg-white divide-y divide-gray-100 rounded-lg shadow-sm dark:bg-gray-700 dark:divide-gray-600"
+          id="user-dropdown">
+          <div class="px-4 py-3">
+            <span class="block text-sm text-gray-900 dark:text-white">Bonnie Green</span>
+            <span class="block text-sm  text-gray-500 truncate dark:text-gray-400">bonnie@gmail.com</span>
+          </div>
+          <ul class="py-2" aria-labelledby="user-menu-button">
+            <li>
+              <a href="#"
+                class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 dark:hover:bg-gray-600 dark:text-gray-200 dark:hover:text-white">Dashboard</a>
+            </li>
+            <li>
+              <a href="#"
+                class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 dark:hover:bg-gray-600 dark:text-gray-200 dark:hover:text-white">Settings</a>
+            </li>
+
+            <li>
+              <a href="#"
+                class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 dark:hover:bg-gray-600 dark:text-gray-200 dark:hover:text-white">Sign
+                out</a>
+            </li>
+          </ul>
+        </div>
+
+
+        <button data-collapse-toggle="navbar-user" type="button"
+          class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-gray-500 rounded-lg md:hidden hover:bg-gray-100   dark:text-gray-400 dark:hover:bg-gray-700 dark:focus:ring-gray-600"
+          aria-controls="navbar-user" aria-expanded="false">
+          <span class="sr-only">Open main menu</span>
+          <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 17 14">
+            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="M1 1h15M1 7h15M1 13h15" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- center -->
+
+      <div class="items-center justify-between hidden w-full   md:flex md:w-auto md:order-1" id="navbar-user">
+        <ul
+          class="flex md:items-center flex-col font-medium p-4   md:p-0 mt-4 border border-gray-100 rounded-lg md:space-x-8 rtl:space-x-reverse md:flex-row md:mt-0 md:border-0    dark:border-gray-700">
+          <li>
+            <a href="index.html"
+              class="block py-2 px-3 text-accent-gold bg-transparent rounded-sm md:bg-transparent  md:p-0 md:dark:text-dark-text border-b-2 dark:border-dark-text"
+              aria-current="page">Home</a>
+          </li>
+          <li>
+            <a href="#"
+              class="block py-2 px-3  hover:bg-gray-100 text-gray-900 md:hover:bg-transparent md:hover:text-accent-gold md:p-0 dark:text-white md:dark:hover:text- dark:hover:bg-gray-700 dark:hover:text-dark-text md:dark:hover:bg-transparent dark:border-gray-700">About
+              Us</a>
+          </li>
+          <li>
+            <a href="#"
+              class="block py-2 px-3  hover:bg-gray-100 text-gray-900 md:hover:bg-transparent md:hover:text-accent-gold md:p-0 dark:text-white md:dark:hover:text- dark:hover:bg-gray-700 dark:hover:text-dark-text md:dark:hover:bg-transparent dark:border-gray-700">
+              Projects</a>
+          </li>
+          <li>
+            <a href="#"
+              class="block py-2 px-3  hover:bg-gray-100 text-gray-900 md:hover:bg-transparent md:hover:text-accent-gold md:p-0 dark:text-white md:dark:hover:text- dark:hover:bg-gray-700 dark:hover:text-dark-text md:dark:hover:bg-transparent dark:border-gray-700">
+              Pricing</a>
+          </li>
+          <li>
+            <a href="#"
+              class="block py-2 px-3  hover:bg-gray-100 text-gray-900 md:hover:bg-transparent md:hover:text-accent-gold md:p-0 dark:text-white md:dark:hover:text- dark:hover:bg-gray-700 dark:hover:text-dark-text md:dark:hover:bg-transparent dark:border-gray-700">
+              Mentors</a>
+          </li>
+          <li>
+            <a href="#"
+              class="block py-2 px-3  hover:bg-gray-100 text-gray-900 md:hover:bg-transparent md:hover:text-accent-gold md:p-0 dark:text-white md:dark:hover:text- dark:hover:bg-gray-700 dark:hover:text-dark-text md:dark:hover:bg-transparent dark:border-gray-700">
+              Courses</a>
+          </li>
+
+          <li>
+            <button id="theme-toggle" type="button"
+              class="text-gray-500 dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-700  rounded-2xl  text-sm py-1 px-3 block">
+              <svg id="theme-toggle-dark-icon" class="hidden w-5 h-5" fill="currentColor" viewBox="0 0 20 20"
+                xmlns="http://www.w3.org/2000/svg">
+                <path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path>
+              </svg>
+              <svg id="theme-toggle-light-icon" class="hidden w-5 h-5" fill="currentColor" viewBox="0 0 20 20"
+                xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z"
+                  fill-rule="evenodd" clip-rule="evenodd"></path>
+              </svg>
+            </button>
+          </li>
+
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+
+  <!-- end nav  -->
+
+  <!-- < !--start hero page-- > -->
+
+
+  <section>
+    <div class="max-w-screen-xl flex-col-reverse gap-3 md:gap-0 flex md:flex-row mx-auto mt-10  items-center ">
+      <div
+        class="md:w-2/3 w-full flex flex-col flex-wrap p-5 animate__animated animate__slideInLeft large centered row">
+        <h1 class="text-4xl text-dark-primary-blue  dark:text-accent-gold mb-5">LightHouse</h1>
+        <div class="h-[56px] md:h-[32px]">
+          <h2 class="mb-5 text-lg md:text-2xl dark:text-primary-blue text-accent-gold " id="typed"></h2>
+        </div>
+
+        <script>
+          document.addEventListener("DOMContentLoaded", function () {
+            new Typed("#typed", {
+              strings: [
+                "Event Planning - Photography - Content Writing - Interior Design "
+              ],
+              typeSpeed: 40,     // سرعة الكتابة
+              backSpeed: 20,      // سرعة المسح
+              backDelay: 500,    // كم ينتظر قبل المسح
+                  // كم ينتظر قبل البداية
+              loop: true,         // تشغيل اللوب
+              smartBackspace: true // يمسح بس النص المختلف
+            });
+          });
+        </script>
+        <p class="text-sm md:text-xl text-light-text-color dark:text-dark-text leading-9  ">
+          At "LightHouse," we believe that true learning lies in the achievement of projects, not in the mere
+          consumption
+          of knowledge. Our platform is your compass that guides you on your creative journey, where we provide you with
+          the tools and mentorship needed to transform your ideas into tangible accomplishments. Join us today, build
+          your skills step-by-step through hands-on projects, and let the light of knowledge illuminate your path toward
+          mastery and excellence in your favorite fields.
+        </p>
+        <div class="mt-3 flex gap-3">
+          <button
+            class=" text-white dark:bg-primary-blue bg-dark-primary-blue hover:opacity-90 hover:dark:opacity-70 text-center cursor-pointer w-[130px] py-3 px-8 rounded-2xl ">
+            Begin
+          </button>
+          <button
+            class=" text-white dark:bg-primary-blue  bg-dark-primary-blue hover:opacity-90 hover:dark:opacity-70 text-center cursor-pointer w-[130px] py-3 px-8 dark:drop-shadow-sm rounded-2xl ">
+            Discover
+          </button>
+        </div>
+      </div>
+      <div
+        class="md:w-1/3 flex justify-center  rounded-3xl  md:justify-end  w-full animate__animated animate__slideInRight">
+        <img src="assets/image/hero-img.png" width="90%"
+          class=" border-img  dark:shadow-xl rounded-3xl  shadow-gray-600" alt="">
+      </div>
+    </div>
+  </section>
+
+
+
+  <!--end hero page-- >
+
+
+
+ < !--start features -->
+
+  <section class="md:p-10 py-10 px-8 mt-16 dark:bg-inherit bg-gray-200">
+
+
+
+    <div>
+      <h2 class="text-4xl font-bold text-center  mb-4 dark:text-accent-gold">Why LightHouse</h2>
+      <p class="text-xl dark:text-dark-text text-center md:px-16 pt-5 text-primary-blue">In a world full of
+        theoretical knowledge, we
+        offer you a completely different approach. Our platform is
+        specifically designed to help you turn your passion into tangible achievements and practical skills, by focusing
+        on what truly matters.</p>
+
+    </div>
+    <div class="grid grid-cols-1 mt-10 md:grid-cols-3 gap-4 md:px-20  ">
+      <div class="md:p-4 py-4 px-2 bg-gray-50 dark:bg-dark-card text-center card rounded-xl left-box ">
+        <!-- icon -->
+        <i class="fa-solid fa-laptop-file text-accent-gold text-3xl mb-3"></i>
+        <!-- h4 -->
+        <h4 class="mb-2 text-2xl bold text-dark-primary-blue"> Project-Based Learning</h4>
+        <!-- p -->
+        <p class="dark:text-[#eeeeeec6] text-gray-900  px-2 leading-8"> We don't just offer lectures; we guide you
+          step-by-step in building complete, tangible projects. Every
+          learning path is a journey toward a practical accomplishment.</p>
+      </div>
+
+      <div class="md:p-4 py-4 px-2 bg-gray-50 dark:bg-dark-card text-center  rounded-xl relative card center-box">
+        <!-- icon -->
+        <i class="fa-solid fa-chalkboard-user text-accent-gold text-3xl mb-3"></i>
+        <!-- h4 -->
+        <h4 class="mb-2 text-2xl bold text-blue-950 dark:text-dark-primary-blue"> Expert Mentorship</h4>
+        <!-- p -->
+        <p class="dark:text-[#eeeeeec6] text-gray-900 px-2 leading-8"> Never lose your way. Our instructors and mentors
+          are here to provide personalized support and answer your
+          questions, ensuring you stay on the right path.
+        </p>
+      </div>
+
+
+
+      <div class="md:p-4 py-4 px-2 bg-gray-50 dark:bg-dark-card text-center  rounded-xl card right-box">
+        <!-- icon -->
+        <i class="fa-solid fa-palette text-accent-gold text-3xl mb-3 rotaion-icons"></i>
+        <!-- h4 -->
+        <h4 class="mb-2 text-2xl bold text-dark-primary-blue"> Tangible Results</h4>
+        <!-- p -->
+        <p class="dark:text-[#eeeeeec6] text-gray-900 px-2 leading-8"> Every project you complete is a testament to your
+          skills. In the end, you will have a strong portfolio that proves your competence.</p>
+      </div>
+
+
+    </div>
+
+  </section>
+
+  <!--end features-- >
+
+
+
+  <  !--start category -->
+
+  <section class="py-16 bg-light-secondary-blue mt-16">
+    <div class="container mx-auto px-4 text-center">
+      <h2 class="text-4xl font-bold text-light-text-color dark:text-dark-text-color mb-4 dark:text-accent-gold">
+        Discover Your Passion
+      </h2>
+      <p class="text-lg text-primary-blue leading-relaxed max-w-4xl mx-auto mb-10 dark:text-dark-text ">
+        Choose the field that matches your passion and start building your first project within one of these creative
+        categories:
+      </p>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10  ">
+
+        <a href="/category/interior-design.html" class="block course-1 ">
+          <div
+            class="bg-white dark:bg-dark-background p-6 shadow-lg transition-transform duration-300 hover:scale-103 border-2 border-gray-200 dark:border-[#eeeeee8a] rounded-xl">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+              stroke="currentColor" class="mx-auto h-16 w-16 mb-4 text-accent-gold">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M8.25 21v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21m0 0h4.5V3.545M12.75 21h7.5V10.75M2.25 21h1.5m18 0h-18M2.25 9l4.5-1.636M18.75 3l-1.5.545m0 6.205 3 1m1.5.5-1.5-.5M6.75 7.364V3h-3v18m3-13.636 10.5-3.819" />
+            </svg>
+
+            <h3 class="text-2xl font-semibold text-dark-background dark:text-primary-blue">
+              Interior Design
+            </h3>
+          </div>
+        </a>
+
+        <a href="/category/handicrafts.html" class="block course-2">
+          <div
+            class="bg-white dark:bg-dark-background p-6 shadow-lg transition-transform duration-300 hover:scale-103 border-2 border-gray-200 dark:border-[#eeeeee8a] rounded-xl ">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+              stroke="currentColor" class="mx-auto h-16 w-16 mb-4 text-accent-gold">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M9.75 3.104v5.714a2.25 2.25 0 0 1-.659 1.591L5 14.5M9.75 3.104c-.251.023-.501.05-.75.082m.75-.082a24.301 24.301 0 0 1 4.5 0m0 0v5.714c0 .597.237 1.17.659 1.591L19.8 15.3M14.25 3.104c.251.023.501.05.75.082M19.8 15.3l-1.57.393A9.065 9.065 0 0 1 12 15a9.065 9.065 0 0 0-6.23-.693L5 14.5m14.8.8 1.402 1.402c1.232 1.232.65 3.318-1.067 3.611A48.309 48.309 0 0 1 12 21c-2.773 0-5.491-.235-8.135-.687-1.718-.293-2.3-2.379-1.067-3.61L5 14.5" />
+            </svg>
+
+            <h3 class="text-2xl font-semibold text-dark-background dark:text-primary-blue">
+              Handicrafts
+            </h3>
+          </div>
+        </a>
+
+        <a href="/category/entrepreneurship.html" class="block course-3">
+          <div
+            class="bg-white dark:bg-dark-background p-6  shadow-lg transition-transform duration-300 hover:scale-103 border-2 border-gray-200 dark:border-[#eeeeee8a] rounded-xl">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+              stroke="currentColor" class="mx-auto h-16 w-16 mb-4  text-accent-gold">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M2.25 8.25h19.5M2.25 9h19.5m-16.5 5.25h6m-6 2.25h3m-3.75 3h15a2.25 2.25 0 0 0 2.25-2.25V6.75A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25v10.5A2.25 2.25 0 0 0 4.5 19.5Z" />
+            </svg>
+
+            <h3 class="text-2xl font-semibold text-dark-background dark:text-dark-text-color dark:text-primary-blue">
+              Entrepreneurship
+            </h3>
+          </div>
+        </a>
+
+        <a href="/category/photography.html" class="block course-4">
+          <div
+            class="bg-white dark:bg-dark-background p-6  shadow-lg transition-transform duration-300 hover:scale-103 border-2 border-gray-200 dark:border-[#eeeeee8a] rounded-xl">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+              stroke="currentColor" class="mx-auto h-16 w-16 mb-4  text-accent-gold">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="m15.75 10.5 4.72-4.72a.75.75 0 0 1 1.28.53v11.38a.75.75 0 0 1-1.28.53l-4.72-4.72M4.5 18.75h9a2.25 2.25 0 0 0 2.25-2.25v-9a2.25 2.25 0 0 0-2.25-2.25h-9A2.25 2.25 0 0 0 2.25 7.5v9a2.25 2.25 0 0 0 2.25 2.25Z" />
+            </svg>
+
+            <h3 class="text-2xl font-semibold text-dark-background dark:text-primary-blue">
+              Photography
+            </h3>
+          </div>
+        </a>
+
+
+
+        <a href="/category/photography.html" class="block course-5">
+          <div
+            class="bg-white dark:bg-dark-background p-6  shadow-lg transition-transform duration-300 hover:scale-103 border-2 border-gray-200 dark:border-[#eeeeee8a] rounded-xl">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+              stroke="currentColor" class="mx-auto h-16 w-16 mb-4  text-accent-gold">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="m9 9 10.5-3m0 6.553v3.75a2.25 2.25 0 0 1-1.632 2.163l-1.32.377a1.803 1.803 0 1 1-.99-3.467l2.31-.66a2.25 2.25 0 0 0 1.632-2.163Zm0 0V2.25L9 5.25v10.303m0 0v3.75a2.25 2.25 0 0 1-1.632 2.163l-1.32.377a1.803 1.803 0 0 1-.99-3.467l2.31-.66A2.25 2.25 0 0 0 9 15.553Z" />
+            </svg>
+
+
+            <h3 class="text-2xl font-semibold text-dark-background dark:text-primary-blue">
+              Music Performance
+            </h3>
+          </div>
+        </a>
+
+
+
+        <a href="/category/photography.html" class="block course-6">
+          <div
+            class="bg-white dark:bg-dark-background p-6  shadow-lg transition-transform duration-300 hover:scale-103 border-2 border-gray-200 dark:border-[#eeeeee8a] rounded-xl">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+              stroke="currentColor" class="mx-auto h-16 w-16 mb-4  text-accent-gold">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z" />
+            </svg>
+
+
+            <h3 class="text-2xl font-semibold text-dark-background dark:text-primary-blue">
+              Fitness
+            </h3>
+          </div>
+        </a>
+
+
+
+
+        <a href="/category/photography.html" class="block course-7">
+          <div
+            class="bg-white dark:bg-dark-background p-6  shadow-lg transition-transform duration-300 hover:scale-103 border-2 border-gray-200 dark:border-[#eeeeee8a] rounded-xl">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+              stroke="currentColor" class="mx-auto h-16 w-16 mb-4  text-accent-gold">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="m7.848 8.25 1.536.887M7.848 8.25a3 3 0 1 1-5.196-3 3 3 0 0 1 5.196 3Zm1.536.887a2.165 2.165 0 0 1 1.083 1.839c.005.351.054.695.14 1.024M9.384 9.137l2.077 1.199M7.848 15.75l1.536-.887m-1.536.887a3 3 0 1 1-5.196 3 3 3 0 0 1 5.196-3Zm1.536-.887a2.165 2.165 0 0 0 1.083-1.838c.005-.352.054-.695.14-1.025m-1.223 2.863 2.077-1.199m0-3.328a4.323 4.323 0 0 1 2.068-1.379l5.325-1.628a4.5 4.5 0 0 1 2.48-.044l.803.215-7.794 4.5m-2.882-1.664A4.33 4.33 0 0 0 10.607 12m3.736 0 7.794 4.5-.802.215a4.5 4.5 0 0 1-2.48-.043l-5.326-1.629a4.324 4.324 0 0 1-2.068-1.379M14.343 12l-2.882 1.664" />
+            </svg>
+
+            <h3 class="text-2xl font-semibold text-dark-background dark:text-primary-blue">
+              Home Gardening
+            </h3>
+          </div>
+        </a>
+
+
+
+        <a href="/category/photography.html" class="block course-8">
+          <div
+            class="bg-white dark:bg-dark-background p-6  shadow-lg transition-transform duration-300 hover:scale-103 border-2 border-gray-200 dark:border-[#eeeeee8a] rounded-xl">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+              stroke="currentColor" class="mx-auto h-16 w-16 mb-4  text-accent-gold">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M12 8.25v-1.5m0 1.5c-1.355 0-2.697.056-4.024.166C6.845 8.51 6 9.473 6 10.608v2.513m6-4.871c1.355 0 2.697.056 4.024.166C17.155 8.51 18 9.473 18 10.608v2.513M15 8.25v-1.5m-6 1.5v-1.5m12 9.75-1.5.75a3.354 3.354 0 0 1-3 0 3.354 3.354 0 0 0-3 0 3.354 3.354 0 0 1-3 0 3.354 3.354 0 0 0-3 0 3.354 3.354 0 0 1-3 0L3 16.5m15-3.379a48.474 48.474 0 0 0-6-.371c-2.032 0-4.034.126-6 .371m12 0c.39.049.777.102 1.163.16 1.07.16 1.837 1.094 1.837 2.175v5.169c0 .621-.504 1.125-1.125 1.125H4.125A1.125 1.125 0 0 1 3 20.625v-5.17c0-1.08.768-2.014 1.837-2.174A47.78 47.78 0 0 1 6 13.12M12.265 3.11a.375.375 0 1 1-.53 0L12 2.845l.265.265Zm-3 0a.375.375 0 1 1-.53 0L9 2.845l.265.265Zm6 0a.375.375 0 1 1-.53 0L15 2.845l.265.265Z" />
+            </svg>
+
+
+            <h3 class="text-2xl font-semibold text-dark-background dark:text-primary-blue">
+              Culinary Arts
+            </h3>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!--end category-- >
+
+
+  < !--start our story-- > -->
+
+  <section>
+    <div class="grid md:grid-cols-2 p-8 md:px-[140px] md:pb-0 mt-16 dark:bg-inherit   ">
+      <div class="inline-flex  justify-center flex-col order-2 md:mb-16">
+        <h2 class="text-4xl text-dark-background dark:text-accent-gold mb-5">Our Story</h2>
+        <p class=" dark:text-dark-text leading-6 tracking-wide">LightHouse was founded on a deep belief that true
+          learning goes
+          beyond the mere consumption of information. We believe that every individual holds an inner passion waiting to
+          be discovered and transformed into a tangible achievement. From this belief, the idea of "LightHouse" was
+          born: to be a guide that doesn't just provide knowledge, but directs learners step-by-step towards building
+          their own projects and illuminating their path to excellence.</p>
+
+        <ul class="mt-4 ps-4">
+          <li class="mb-3">
+            <i class="fa-solid fa-pen text-accent-gold md:text-xl"></i>
+            <span class="text-primary-blue ">Expertise exceeding 20 years in our creative fields.</span>
+          </li>
+          <li class="mb-3">
+            <i class="fa-solid fa-pen text-accent-gold  md:text-xl"></i>
+            <span class="text-primary-blue ">Over 5,000 projects successfully completed through our platform.</span>
+          </li>
+          <li class="">
+            <i class="fa-solid fa-pen text-accent-gold  md:text-xl"></i>
+            <span class="text-primary-blue ">A community of over 1,000 creators and achievers from around the
+              world.</span>
+          </li>
+
+        </ul>
+      </div>
+      <div class="inline-flex justify-end order-1  md:order-3">
+        <img src="assets/image/ourstory.png"
+          class="  md:size-[85%] dark:brightness-50 shadow-lg shadow-primary-blue dark:shadow-blue-500/50 rounded-3xl mb-5 md:mb-0  "
+          alt="">
+      </div>
+    </div>
+  </section>
+
+  <!-- end our story -->
+
+  <!-- start courses  -->
+
+
+  <section class=" bg-white dark:bg-dark-background mt-16 ">
+    <div class="container mx-auto px-4">
+      <h2 class="text-4xl font-bold text-dark-background dark:text-accent-gold mb-12 text-center">
+        Courses
+      </h2>
+      <div class="grid sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+
+        <div
+          class="bg-light-secondary-blue dark:bg-dark-secondary-blue rounded-lg shadow-lg overflow-hidden relative h-[450px]">
+          <div class="absolute top-2 right-1 bg-[#f0cb25a2] text-white rounded-xl p-2 ">Interior Design</div>
+          <img src="assets/image/inner-design.jpeg" alt="Interior Design Course" class="w-full h-48 object-cover ">
+          <div class="p-6 text-left">
+            <h3 class="text-2xl font-semibold text-light-text-color dark:text-dark-text-color mb-2">
+              Interior Design 1
+            </h3>
+            <p class="text-dark-secondary-blue dark:text-dark-text mb-4">
+              Transform your personal space into a masterpiece. Learn principles, choose colors, and execute your own
+              project.
+            </p>
+            <div>
+              <div class="inline-block absolute bottom-5 text-red-700 dark:text-amber-400 text-2xl right-10 py-2">
+                <span>150<span class="text-lg ms-1 ">$</span></span>
+              </div>
+              <a href="course.html"
+                class="inline-block px-6 py-2 bg-accent-gold  dark:bg-primary-blue bottom-5 absolute text-dark-background font-semibold rounded-full hover:bg-yellow-500 transition duration-300">
+                Explore
+              </a>
+            </div>
+          </div>
+        </div>
+
+
+
+
+        <div
+          class="bg-light-secondary-blue dark:bg-dark-secondary-blue rounded-lg shadow-lg overflow-hidden relative h-[450px]">
+          <div class="absolute top-2 right-1 bg-[#f0cb25a2] text-white rounded-xl p-2 ">Handicrafts
+          </div>
+          <img
+            src="assets/image/Man hands crochets handmade crocheting supplies assorted wool yarn hook knitting top vie.jpeg"
+            alt="Wool Crafts Course" class="w-full h-48 object-cover">
+          <div class="p-6 text-left">
+            <h3 class="text-2xl font-semibold text-light-text-color dark:text-dark-text-color mb-2">
+              Wool & Knitting
+            </h3>
+            <p class="text-dark-secondary-blue dark:text-dark-text mb-4">
+              Discover the warmth of creation. Learn knitting, crocheting, and felt art to craft unique wool pieces.
+            </p>
+            <div>
+              <div class="inline-block absolute bottom-5 text-red-700 dark:text-amber-400 text-2xl right-10 py-2">
+                <span>80<span class="text-lg ms-1 ">$</span></span>
+              </div>
+              <a href="/courses/interior-design.html"
+                class="inline-block px-6 py-2 bg-accent-gold dark:bg-primary-blue bottom-5 absolute text-dark-background font-semibold rounded-full hover:bg-yellow-500 transition duration-300">
+                Explore
+              </a>
+            </div>
+          </div>
+        </div>
+
+
+
+
+        <div
+          class="bg-light-secondary-blue dark:bg-dark-secondary-blue rounded-lg shadow-lg overflow-hidden relative h-[450px]">
+          <div class="absolute top-2 right-1 bg-[#f0cb25a2] text-white rounded-xl p-2 ">Photography</div>
+          <img src="assets/image/photograph.jpeg" class="w-full h-48 object-cover">
+          <div class="p-6 text-left">
+            <h3 class="text-2xl font-semibold text-light-text-color dark:text-dark-text-color mb-2">
+              Photography
+            </h3>
+            <p class="text-dark-secondary-blue dark:text-dark-text mb-4">
+              Capture your special moments. Learn the art of photography from experts and create a professional album.
+            </p>
+            <div>
+              <div class="inline-block absolute bottom-5 text-red-700 dark:text-amber-400 text-2xl right-10 py-2">
+                <span>180<span class="text-lg ms-1 ">$</span></span>
+              </div>
+              <a href="/courses/interior-design.html"
+                class="inline-block px-6 py-2 bg-accent-gold dark:bg-primary-blue bottom-5 absolute text-dark-background font-semibold rounded-full hover:bg-yellow-500 transition duration-300">
+                Explore
+              </a>
+            </div>
+          </div>
+        </div>
+
+
+
+
+        <div
+          class="bg-light-secondary-blue dark:bg-dark-secondary-blue rounded-lg shadow-lg overflow-hidden relative h-[450px]">
+          <div class="absolute top-2 right-1 bg-[#f0cb25a2] text-white rounded-xl p-2 ">Entrepreneurship</div>
+          <img
+            src="assets/image/Businessmen point to successful business growth plans, ladder of success, action planning and long-term business goals_.jpeg"
+            alt="Entrepreneurship Course" class="w-full h-48 object-cover">
+          <div class="p-6 text-left">
+            <h3 class="text-2xl font-semibold text-light-text-color dark:text-dark-text-color mb-2">
+              Entrepreneurship
+            </h3>
+            <p class="text-dark-secondary-blue dark:text-dark-text  mb-4">
+              Turn your idea into a successful venture. Learn to build business plans and launch your own project.
+            </p>
+            <div>
+              <div class="inline-block absolute bottom-5 text-red-700 dark:text-amber-400 text-2xl right-10 py-2">
+                <span>250<span class="text-lg ms-1 ">$</span></span>
+              </div>
+              <a href="/courses/interior-design.html"
+                class="inline-block px-6 py-2 bg-accent-gold dark:bg-primary-blue bottom-5 absolute text-dark-background font-semibold rounded-full hover:bg-yellow-500 transition duration-300">
+                Explore
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+    <div class="mt-5  flex justify-end me-5">
+      <button
+        class="bg-accent-gold hover:bg-primary-blue dark:bg-primary-blue dark:hover:bg-accent-gold px-20 rounded-tl-3xl rounded-br-3xl   py-2">
+        <a href="courses.html  " class="text-center text-shadow-dark-primary-blue">More Courses</a>
+      </button>
+    </div>
+  </section>
+
+
+  <!-- end courses -->
+
+
+  <!-- < !--start path-- > -->
+
+
+
+  <section
+    class="bg-center bg-no-repeat bg-cover mt-[100px] bg-fixed bg-[url('https://i.pinimg.com/736x/4b/2a/d0/4b2ad07bbe78bc4a746ccd62fb2dd786.jpg')] bg-gray-700 bg-blend-multiply">
+    <div class="px-4 mx-auto max-w-screen-xl text-center py-38 ">
+      <h1 class="mb-4 text-2xl font-extrabold tracking-tight leading-none text-white md:text-3xl lg:text-5xl">Find the
+        right learning path for you</h1>
+      <p class="mb-8 text-sm font-normal text-dark-text lg:text-xl sm:px-16 lg:px-48">We can help you learn with the
+        best and shortest way</p>
+      <div class="flex flex-col space-y-4 sm:flex-row sm:justify-center sm:space-y-0">
+        <a href="#"
+          class="inline-flex justify-center items-center py-3 px-5 text-base font-medium text-center text-white rounded-lg bg-accent-gold dark:bg-dark-card hover:bg-primary-blue dark:hover:bg-accent-gold ">
+          Start now
+          <svg class="w-3.5 h-3.5 ms-2 rtl:rotate-180" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none"
+            viewBox="0 0 14 10">
+            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="M1 5h12m0 0L9 1m4 4L9 9" />
+          </svg>
+        </a>
+        <a href="#"
+          class="inline-flex justify-center hover:text-gray-900 items-center py-3 px-5 sm:ms-4 text-base font-medium text-center text-white rounded-lg border border-white hover:bg-gray-100 focus:ring-4 focus:ring-gray-400">
+          Learn more
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+
+
+  <!--end path-- >
+
+
+
+ < !--start FAQ -->
+  <section class=" bg-white py-16 dark:bg-dark-background mt-16">
+    <h2 class="text-4xl font-bold text-dark-background dark:text-accent-gold mb-12 text-center">Frequently Asked
+      Questions</h2>
+    <div class="flex flex-col md:flex-row md:px-[140px] items-center">
+
+      <div class="md:w-[50%] order-2 px-4">
+        <div id="accordion-collapse" data-accordion="collapse">
+          <h2 id="accordion-collapse-heading-1 ">
+            <button type="button"
+              class="flex items-center justify-between w-full p-5 font-medium rtl:text-right text-gray-500  border border-b-0 border-gray-200 rounded-t-xl   dark:border-gray-700 bg-gray-200 dark:bg-slate-900  hover:bg-gray-100 dark:hover:bg-gray-800 gap-3"
+              data-accordion-target="#accordion-collapse-body-1" aria-expanded="true"
+              aria-controls="accordion-collapse-body-1">
+              <span> What distinguishes LightHouse from other learning platforms?</span>
+              <svg data-accordion-icon class="w-3 h-3 rotate-180 shrink-0" aria-hidden="true"
+                xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 10 6">
+                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M9 5 5 1 1 5" />
+              </svg>
+            </button>
+
+          </h2>
+          <div id="accordion-collapse-body-1" class="hidden" aria-labelledby="accordion-collapse-heading-1">
+            <div class="p-5 border border-b-0 border-gray-200 dark:border-gray-700 dark:bg-gray-900">
+              <p class="mb-2 text-gray-500 ">LightHouse is distinguished by its practical, project-based
+                approach. We focus on empowering you to build real, tangible projects from scratch, rather than just
+                providing theoretical knowledge.</p>
+
+            </div>
+          </div>
+
+
+
+          <h2 id="accordion-collapse-heading-2">
+            <button type="button"
+              class="flex items-center justify-between w-full p-5 font-medium rtl:text-right text-gray-500 border border-b-0 border-gray-200  dark:border-gray-700 bg-gray-200 dark:bg-slate-900  hover:bg-gray-100 dark:hover:bg-gray-800 gap-3"
+              data-accordion-target="#accordion-collapse-body-2" aria-expanded="false"
+              aria-controls="accordion-collapse-body-2">
+              <span> Do I need prior experience to start a learning path?</span>
+              <svg data-accordion-icon class="w-3 h-3 rotate-180 shrink-0" aria-hidden="true"
+                xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 10 6">
+                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M9 5 5 1 1 5" />
+              </svg>
+            </button>
+          </h2>
+          <div id="accordion-collapse-body-2" class="hidden" aria-labelledby="accordion-collapse-heading-2">
+            <div class="p-5 border border-b-0 border-gray-200 dark:border-gray-700">
+              <p class="mb-2 text-gray-500 dark:text-gray-400">Flowbite is first conceptualized and designed using the
+                No, most of our paths are designed for beginners. All you need is passion and a desire to learn, and we
+                will provide you with the necessary guidance step-by-step.
+              </p>
+              </p>
+
+            </div>
+          </div>
+
+
+
+          <h2 id="accordion-collapse-heading-3">
+            <button type="button"
+              class="flex items-center justify-between w-full p-5 font-medium rtl:text-right text-gray-500 border border-gray-200  dark:border-gray-700 bg-gray-200 dark:bg-slate-900  hover:bg-gray-100 dark:hover:bg-gray-800 gap-3"
+              data-accordion-target="#accordion-collapse-body-3" aria-expanded="false"
+              aria-controls="accordion-collapse-body-3">
+              <span>Is there a community for learners?</span>
+              <svg data-accordion-icon class="w-3 h-3 rotate-180 shrink-0" aria-hidden="true"
+                xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 10 6">
+                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M9 5 5 1 1 5" />
+              </svg>
+            </button>
+          </h2>
+          <div id="accordion-collapse-body-3" class="hidden" aria-labelledby="accordion-collapse-heading-3">
+            <div class="p-5 border border-t-0 border-gray-200 dark:border-gray-700">
+              <p class="mb-2 text-gray-500 dark:text-gray-400">Absolutely. LightHouse is a community of creators. You
+                can
+                connect with other learners and mentors, exchange experiences, and receive continuous support.
+              </p>
+              </p>
+
+            </div>
+          </div>
+          <h2 id="accordion-collapse-heading-4">
+            <button type="button"
+              class="flex items-center justify-between w-full p-5 font-medium rtl:text-right text-gray-500 border border-gray-200  dark:border-gray-700 bg-gray-200 dark:bg-slate-900  hover:bg-gray-100 dark:hover:bg-gray-800 gap-3"
+              data-accordion-target="#accordion-collapse-body-4" aria-expanded="false"
+              aria-controls="accordion-collapse-body-4">
+              <span>How do I get personalized mentorship?</span>
+              <svg data-accordion-icon class="w-3 h-3 rotate-180 shrink-0" aria-hidden="true"
+                xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 10 6">
+                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M9 5 5 1 1 5" />
+              </svg>
+            </button>
+          </h2>
+          <div id="accordion-collapse-body-4" class="hidden" aria-labelledby="accordion-collapse-heading-4">
+            <div class="p-5 border border-t-0 border-gray-200 dark:border-gray-700">
+              <p class="mb-2 text-gray-500 dark:text-gray-400">The main difference is that the core components from
+                Our learning paths include dedicated mentorship sessions where you can connect directly with experienced
+                experts. They provide feedback, answer your questions, and guide you through your project.</p>
+
+
+            </div>
+          </div>
+        </div>
+        <div class="relative mt-4">
+          <form action="">
+
+            <label for="" class="block text-xl text-gray-500 dark:text-dark-text">
+              <i class="fa-solid fa-circle-question text-accent-gold text-xl animate__animated transition-[5s] animate__shakeY animate__infinite"></i>
+              Enter Your Question here</label>
+            <input type="text"
+              class="w-full h-11 border-2 dark:text-dark-text text-dark-background border-gray-300 dark:border-dark-border mt-4 p-2 rounded-lg">
+            <input type="submit" value="Send"
+              class="w-18 h-11 dark:bg-primary-blue bg-accent-gold absolute top-11 right-0 cursor-pointer rounded-lg">
+          </form>
+        </div>
+      </div>
+
+
+
+
+
+
+      <div class="inline-flex justify-end order-1  md:order-3 md:w-[50%] px-4">
+        <img src="assets/image/FAQ.png"
+          class=" md:w-[90%] md:h-[70%]   dark:brightness-50 shadow-lg shadow-primary-blue dark:shadow-blue-500/50 rounded-3xl mb-5 md:mb-0  "
+          alt="">
+      </div>
+    </div>
+
+  </section>
+
+  <!-- < !--end FAQ-- > -->
+
+
+  <!-- < !--start blog-- > -->
+
+  <section class="py-16 bg-white dark:bg-dark-background mt-16">
+    <div class="container mx-auto px-4">
+      <h2 class="text-4xl font-bold text-dark-background dark:text-accent-gold mb-12 text-center">
+        Latest Blog Posts
+      </h2>
+      <div class="grid sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+
+        <div
+          class="bg-light-secondary-blue dark:bg-dark-secondary-blue rounded-lg shadow-lg overflow-hidden relative h-[500px]">
+          <img src="assets/image/blog-1.jpg" alt="Interior Design Course" class="w-full h-48 object-cover ">
+          <div class="p-6 text-left">
+            <h3 class="text-xl font-semibold text-light-text-color dark:text-dark-background mb-2">
+              The Power of Creativity: How a Small Project Can Change Your Life
+            </h3>
+            <p class="text-dark-secondary-blue dark:text-dark-text mb-4 text-sm">
+              Learn how to turn your passion into a tangible reality and create positive change in your career path.
+            </p>
+            <div>
+              <div class=" flex flex-nowrap gap-4 absolute bottom-14">
+                <img src="assets/image/avatar.png " class="w-10  rounded-full" alt="">
+                <div>
+                  <h5 class="text-xl text-accent-gold">lele palmer</h5>
+                  <p class="text-xs text-gray-400">19/6/2025 11:20AM</p>
+                </div>
+              </div>
+
+              <a href="blog.html"
+                class="inline-block px-6 py-2  bg-accent-gold dark:bg-primary-blue bottom-5 right-5 absolute text-dark-background font-semibold rounded-full hover:bg-yellow-500 transition duration-300">
+                Read more
+              </a>
+            </div>
+          </div>
+        </div>
+
+
+
+
+        <div
+          class="bg-light-secondary-blue dark:bg-dark-secondary-blue rounded-lg shadow-lg overflow-hidden relative h-[500px]">
+          <img src="assets/image/blog-3.jpg" alt="Wool Crafts Course" class="w-full h-48 object-cover">
+          <div class="p-6 text-left">
+            <h3 class="text-xl font-semibold  dark:text-dark-background mb-2">
+              5 Tips to Transform Your Home into a Masterpiece 
+            </h3>
+            <p class="text-dark-secondary-blue dark:text-dark-text text-sm mb-4">
+              Simple and innovative ideas for a stunning interior design without breaking the bank.
+            </p>
+            <div>
+              <div class=" flex flex-nowrap gap-4 absolute bottom-14">
+                <img src="assets/image/0441f4980a5e15a53c55cf1067ef9f6e.png " class="w-10  rounded-full" alt="">
+                <div>
+                  <h5 class="text-xl text-accent-gold">Karem Ahmad</h5>
+                  <p class="text-xs text-gray-400">2/6/2025 06:45PM</p>
+                </div>
+              </div>
+
+              <a href="blog.html"
+                class="inline-block px-6 py-2  bg-accent-gold dark:bg-primary-blue bottom-5 right-5 absolute text-dark-background font-semibold rounded-full hover:bg-yellow-500 transition duration-300">
+                Read more
+              </a>
+            </div>
+          </div>
+        </div>
+
+
+
+
+        <div
+          class="bg-light-secondary-blue dark:bg-dark-secondary-blue rounded-lg shadow-lg overflow-hidden relative h-[500px]">
+          <img src="assets/image/blog-1.png" class="w-full h-48 object-cover">
+          <div class="p-6 text-left">
+            <h3 class="text-xl font-semibold text-light-text-color dark:text-dark-background mb-2">
+              From Zero to Mastery: Success Stories from the LightHouse 
+            </h3>
+            <p class="text-dark-secondary-blue dark:text-dark-text mb-4 text-sm">
+              Inspiration from real experiences of learners who started with us and achieved their dreams.
+            </p>
+            <div>
+              <div>
+                <div class=" flex flex-nowrap gap-4 absolute bottom-14">
+                  <img src="assets/image/98871e91476a2a59e755bc4727ec5e63.png " class="w-10  rounded-full" alt="">
+                  <div>
+                    <h5 class="text-xl text-accent-gold">Bonnie Green</h5>
+                    <p class="text-xs text-gray-400">4/5/2025 5:50PM</p>
+                  </div>
+                </div>
+
+                <a href="blog.html"
+                  class="inline-block px-6 py-2  bg-accent-gold dark:bg-primary-blue bottom-5 right-5 absolute text-dark-background font-semibold rounded-full hover:bg-yellow-500 transition duration-300">
+                  Read more
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+
+
+        <div
+          class="bg-light-secondary-blue dark:bg-dark-secondary-blue rounded-lg shadow-lg overflow-hidden relative h-[500px]">
+          <img src="assets/image/BLOG-2.png" alt="Entrepreneurship Course" class="w-full h-48 object-cover">
+          <div class="p-6 text-left">
+            <h3 class="text-xl font-semibold text-light-text-color dark:text-dark-background mb-2">
+              The Art of Smartphone Photography: Capture Photos in Simple Steps
+            </h3>
+            <p class="text-dark-secondary-blue dark:text-dark-text  mb-4 text-sm">
+              Discover how to turn your phone into a powerful photography tool and capture stunning shots.
+            </p>
+            <div>
+              <div>
+                <div class=" flex flex-nowrap gap-4 absolute bottom-14">
+                  <img src="assets/image/avatar.png " class="w-10  rounded-full" alt="">
+                  <div>
+                    <h5 class="text-xl text-accent-gold">lele palmer</h5>
+                    <p class="text-xs text-gray-400">28/4/2025 09:22AM</p>
+                  </div>
+                </div>
+
+                <a href="blog.html"
+                  class="inline-block px-6 py-2  bg-accent-gold dark:bg-primary-blue bottom-5 right-5 absolute text-dark-background font-semibold rounded-full hover:bg-yellow-500 transition duration-300">
+                  Read more
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <div class="mt-5  flex justify-end">
+        <button
+          class="bg-accent-gold hover:bg-primary-blue dark:bg-primary-blue cursor-pointer dark:hover:bg-accent-gold px-20 rounded-tl-3xl rounded-br-3xl  mt-5   py-2"><a
+            href="blog.html">More Blogs ..</a></button>
+      </div>
+    </div>
+  </section>
+  <!--end blog-- >
+
+
+
+
+
+< !--start newsletter-- > -->
+  <section class=" bg-white dark:bg-dark-background mt-16 ">
+
+    <div
+      class="container mx-auto px-5 md:w-[80%] w-[95%] bg-dark-card flex flex-col   py-[100px] flex-nowrap mt-10 text-center shadow-xl/30  shadow-gray-500">
+      <div class="w-full ">
+        <h2 class="text-4xl font-bold   mb-4 md:px-16 dark:text-accent-gold ">Don't miss our daily updates</h2>
+        <hr class="w-1/4 bg-accent-gold mx-auto my-5">
+        <p class="text-xl dark:text-dark-text  md:px-[80px] pt-3 text-shadow-dark-primary-blue"> Join our community and
+          receive
+          inspiring project ideas, expert tips, and exclusive insights directly to your email.</p>
+      </div>
+      <div class="relative mt-12">
+        <form action="">
+          <input type="email" name="" id="ema" placeholder="Enter your email address"
+            class="md:w-[550px] w-full bg-transparent border-2 border-gray-800  dark:bg-blue-50 dark:border-gray-300 focus:ring-none py-4 px-3 rounded-4xl"
+            id="">
+          <input type="submit" value="Subscribe"
+            class="w-[100px] bg-accent-gold py-3 rounded-4xl px-3 my-[3px] absolute right-[2%] md:right-[325px] top-[3px] hover:scale-[1.03] transition-[1s] cursor-pointer">
+        </form>
+        <h2 class="mt-8 dark:text-dark-text">**We promise we will never spam your account</h2>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- end newsletter -->
+
+
+  <!-- < !--start footer-- > -->
+
+  <footer
+    class="pt-16 bg-primary-blue dark:inset-shadow-none inset-shadow-xs inset-shadow-black mt-[100px]   dark:bg-gradient-to-b from-dark-primary-blue to-dark-secondary-blue">
+    <div class="container mx-auto pb-6">
+      <div>
+        <h2
+          class="self-center text-center text-4xl font-semibold whitespace-nowrap text-text-logo dark:text-accent-gold first-letter:text-5xl">
+          Light<span class="text-5xl">H</span>ouse</h2>
+      </div>
+      <div class="items-center mt-8 justify-between  w-full    flex md:w-auto md:order-1">
+        <ul
+          class="flex items-center  font-medium px-4 md:p-8 mx-auto    mt-4   md:space-x-8 rtl:space-x-reverse md:flex-row md:mt-0     ">
+          <li>
+            <a href="index.html"
+              class="block py-2 px-2 md:px-3  text-xs md:text-xl hover:text-dark-text text-accent-gold bg-transparent rounded-sm  md:text-accent-gold md:p-0 md:dark:text-dark-text border-b-2 dark:border-dark-text"
+              aria-current="page">Home</a>
+          </li>
+          <li>
+            <a href="#"
+              class="block py- px-22md: px-3 text-xs md:text-xl   hover:text-dark-text text-gray-900 hover:bg-transparent md:hover:text-accent-gold md:p-0 dark:text-white md:dark:hover:text-  dark:hover:text-dark-text dark:hover:bg-transparent dark:border-gray-700">About
+              Us</a>
+          </li>
+          <li>
+            <a href="#"
+              class="block py-2 px-2 md:px-3  text-xs md:text-xl  hover:text-dark-text text-gray-900 hover:bg-transparent md:hover:text-accent-gold md:p-0 dark:text-white md:dark:hover:text-  dark:hover:text-dark-text dark:hover:bg-transparent dark:border-gray-700">
+              Projects</a>
+          </li>
+          <li>
+            <a href="#"
+              class="block py-2 px-2 md:px-3  text-xs md:text-xl  hover:text-dark-text text-gray-900 md:hover:bg-transparent md:hover:text-accent-gold md:p-0 dark:text-white md:dark:hover:text-  dark:hover:text-dark-text md:dark:hover:bg-transparent dark:border-gray-700">
+              Pricing</a>
+          </li>
+          <li>
+            <a href="#"
+              class="block py-2 px-2 md:px-3  text-xs md:text-xl  hover:text-dark-text text-gray-900 md:hover:bg-transparent md:hover:text-accent-gold md:p-0 dark:text-white md:dark:hover:text-  dark:hover:text-dark-text md:dark:hover:bg-transparent dark:border-gray-700">
+              Mentors</a>
+          </li>
+          <li>
+            <a href="#"
+              class="block py-2 px-2 md:px-3  text-xs md:text-xl  hover:text-dark-text text-gray-900 md:hover:bg-transparent md:hover:text-accent-gold md:p-0 dark:text-white md:dark:hover:text-  dark:hover:text-dark-text md:dark:hover:bg-transparent dark:border-gray-700">
+              Courses</a>
+          </li>
+
+
+
+        </ul>
+      </div>
+      <div class="items-center md:mt-8 mt-2 justify-between  w-full  flex md:w-auto md:order-1">
+        <ul
+          class="flex md:items-center  font-medium p-4 mx-auto   md:p-0 mt-4   md:space-x-8 rtl:space-x-reverse  md:mt-0  gap-4   ">
+
+          <li class="text-2xl text-dark-text dark:text-dark-background  hover:text-accent-gold "><i
+              class="fa-brands fa-facebook"></i></li>
+          <li class="text-2xl text-dark-text  dark:text-dark-background hover:text-accent-gold "><i
+              class="fa-brands fa-whatsapp"></i></li>
+          <li class="text-2xl text-dark-text dark:text-dark-background  hover:text-accent-gold "><i
+              class="fa-brands fa-instagram"></i></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bg-dark-primary-blue py-3 ">
+      <h2 class="text-dark-text text-center">&copy; All Rights Reserved</h2>
+    </div>
+  </footer>
+
+
+  <!-- end footer-- > -->
+
+
+
+
+  <script src="https://unpkg.com/scrollreveal@4.0.0/dist/scrollreveal.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
+  <script src="assets/javascript/script.js"></script>
+</body>
+
+</html>
